@@ -1,0 +1,32 @@
+\section*{Common skeleton}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[XP
+  [Filler\\\feat{\textit{i}F}, name=f]
+  [X$'$
+    [X\\\feat{F, \uF{F}, EF}]
+    [TP
+      [DP\\subject]
+      [T$'$
+        [T]
+        [$v$P
+          [\cpy{Filler}, name=f1]
+          [$v'$
+            [\ldots]
+            [VP
+              [V]
+              [\cpy{Filler}, name=f0]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (f0) to[out=south west, in=south] (f1);
+\draw[mv] (f1) to[out=west,       in=south] (f);
+\end{forest}
+\end{adjustbox}
+
+\medskip
+F = Q (wh-question) / Excl (exclamative) / Rel (relative) / Top (topicalization) / Deg (comparative correlative).

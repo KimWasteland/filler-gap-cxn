@@ -1,0 +1,50 @@
+\section*{2. Exclamative: \textit{What a nice car you bought!}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[CP
+  [DP, name=ex
+    [DegP\\\w{what}\\\feat{\textit{i}Wh}, name=exL]
+    [D$'$
+      [D\\\w{a}]
+      [NP
+        [AP\\\w{nice}]
+        [NP\\\w{car}]
+      ]
+    ]
+  ]
+  [C$'$
+    [C\\\feat{Excl, Fact, \uF{Wh}, EF}\\\nul]
+    [TP
+      [DP\\\w{you}, name=subj]
+      [T$'$
+        [T\\\feat{past, \uF{\phif}, EPP}\\\nul]
+        [$v$P
+          [DP\\\cpy{what a nice car}, name=ex1]
+          [$v'$
+            [DP\\\cpy{you}, name=subj0]
+            [$v'$
+              [$v$
+                [V\\\w{bought}, name=Vv]
+                [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+              ]
+              [VP
+                [V\\\cpy{bought}, name=V0]
+                [DP\\\cpy{what a nice car}, name=ex0]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (ex0)   to[out=south west, in=south] (ex1);
+\abar{ex1}{ex}{exL}
+\draw[mv] (subj0) to[out=west,       in=south] (subj);
+\draw[mv] (V0)    to[out=south west, in=south] (Vv);
+\end{forest}
+\end{adjustbox}
+
+\medskip
+\footnotesize No T-to-C: C[Excl] lacks the [Q]-related feature that triggers SAI.
+Excl/Fact features follow Zanuttini \& Portner (2003).

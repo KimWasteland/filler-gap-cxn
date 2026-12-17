@@ -1,0 +1,46 @@
+\section*{4. Topicalization (cartographic split CP; Rizzi 1997): \textit{This book, I like.}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[ForceP
+  [Force\\\feat{Decl}\\\nul]
+  [TopP
+    [DP, name=top
+      [D\\\w{this}, name=topL]
+      [NP\\\w{book}]
+    ]
+    [Top$'$
+      [Top\\\feat{Top, \uF{Top}, EF}\\\nul]
+      [FinP
+        [Fin\\\feat{+fin}\\\nul]
+        [TP
+          [DP\\\w{I}, name=subj]
+          [T$'$
+            [T\\\feat{pres, \uF{\phif}, EPP}\\\nul]
+            [$v$P
+              [DP\\\cpy{this book}, name=top1]
+              [$v'$
+                [DP\\\cpy{I}, name=subj0]
+                [$v'$
+                  [$v$
+                    [V\\\w{like}, name=Vv]
+                    [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+                  ]
+                  [VP
+                    [V\\\cpy{like}, name=V0]
+                    [DP\\\cpy{this book}, name=top0]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (top0)  to[out=south west, in=south] (top1);
+\abar{top1}{top}{topL}
+\draw[mv] (subj0) to[out=west,       in=south] (subj);
+\draw[mv] (V0)    to[out=south west, in=south] (Vv);
+\end{forest}
+\end{adjustbox}

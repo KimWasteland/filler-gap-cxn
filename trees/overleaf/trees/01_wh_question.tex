@@ -1,0 +1,41 @@
+\section*{1. WH-question: \textit{What will John buy?}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[CP
+  [DP\\\w{what}\\\feat{\textit{i}Wh, \uF{Q}}, name=wh]
+  [C$'$
+    [C
+      [T\\\w{will}, name=willC]
+      [C\\\feat{Q, \uF{Wh}, EF}\\\nul]
+    ]
+    [TP
+      [DP\\\w{John}, name=subj]
+      [T$'$
+        [T\\\feat{\uF{\phif}, EPP}\\\cpy{will}, name=willT]
+        [$v$P
+          [DP\\\cpy{what}, name=wh1]
+          [$v'$
+            [DP\\\cpy{John}, name=subj0]
+            [$v'$
+              [$v$
+                [V\\\w{buy}, name=Vv]
+                [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+              ]
+              [VP
+                [V\\\cpy{buy}, name=V0]
+                [DP\\\cpy{what}, name=wh0]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (wh0)   to[out=south west, in=south]  (wh1);   % VP -> vP edge
+\draw[mv] (wh1)   to[out=west,       in=south]  (wh);    % vP edge -> Spec-CP
+\draw[mv] (subj0) to[out=west,       in=south]  (subj);  % Spec-vP -> Spec-TP
+\draw[mv] (V0)    to[out=south west, in=south]  (Vv);    % V -> v
+\draw[mv] (willT) to[out=south west, in=south]  (willC); % T -> C (SAI)
+\end{forest}
+\end{adjustbox}

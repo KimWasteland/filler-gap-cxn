@@ -1,0 +1,4474 @@
+{
+ "0": [
+  {
+   "feature": 16015,
+   "score_animate": 1.6757675409317017,
+   "score_inanimate": 1.1940425634384155,
+   "pos_score_animate": [
+    5.0269999504089355,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.5820000171661377,
+    0.0,
+    0.0
+   ],
+   "density": 0.004864010494202375,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/16015"
+  },
+  {
+   "feature": 9387,
+   "score_animate": 0.04883548989892006,
+   "score_inanimate": 2.76257061958313,
+   "pos_score_animate": [
+    0.14100000262260437,
+    0.006000000052154064,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.163999557495117,
+    0.12399999797344208,
+    0.0
+   ],
+   "density": 0.003931741695851088,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/9387"
+  },
+  {
+   "feature": 2249,
+   "score_animate": 1.2507494688034058,
+   "score_inanimate": 1.2872463464736938,
+   "pos_score_animate": [
+    3.752000093460083,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.861999988555908,
+    0.0,
+    0.0
+   ],
+   "density": 0.010173888877034187,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/2249"
+  },
+  {
+   "feature": 11589,
+   "score_animate": 1.2664979696273804,
+   "score_inanimate": 1.2664883136749268,
+   "pos_score_animate": [
+    3.7990000247955322,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.7990000247955322,
+    0.0,
+    0.0
+   ],
+   "density": 0.006080013234168291,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/11589"
+  },
+  {
+   "feature": 15118,
+   "score_animate": 1.29356849193573,
+   "score_inanimate": 0.5709187388420105,
+   "pos_score_animate": [
+    3.88100004196167,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    1.7130000591278076,
+    0.0,
+    0.0
+   ],
+   "density": 0.0032426738180220127,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/15118"
+  },
+  {
+   "feature": 4079,
+   "score_animate": 0.4187205135822296,
+   "score_inanimate": 0.47438594698905945,
+   "pos_score_animate": [
+    1.25600004196167,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    1.4229999780654907,
+    0.0,
+    0.0
+   ],
+   "density": 0.011754692532122135,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/4079"
+  },
+  {
+   "feature": 12678,
+   "score_animate": 0.12415868043899536,
+   "score_inanimate": 0.7609221935272217,
+   "pos_score_animate": [
+    0.3720000088214874,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    2.2829999923706055,
+    0.0,
+    0.0
+   ],
+   "density": 0.004337076097726822,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/12678"
+  },
+  {
+   "feature": 2007,
+   "score_animate": 0.1573435217142105,
+   "score_inanimate": 0.4355114996433258,
+   "pos_score_animate": [
+    0.47200000286102295,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    1.3070000410079956,
+    0.0,
+    0.0
+   ],
+   "density": 0.036925945430994034,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/2007"
+  },
+  {
+   "feature": 11794,
+   "score_animate": 0.1579030454158783,
+   "score_inanimate": 0.4245738089084625,
+   "pos_score_animate": [
+    0.4740000069141388,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    1.2740000486373901,
+    0.0,
+    0.0
+   ],
+   "density": 0.030724333599209785,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/11794"
+  },
+  {
+   "feature": 8786,
+   "score_animate": 0.5524395704269409,
+   "score_inanimate": 0.026342682540416718,
+   "pos_score_animate": [
+    1.656999945640564,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    0.07900000363588333,
+    0.0,
+    0.0
+   ],
+   "density": 0.007579749915748835,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/0-gemmascope-res-16k/8786"
+  }
+ ],
+ "1": [
+  {
+   "feature": 14753,
+   "score_animate": 1.2590316534042358,
+   "score_inanimate": 6.404407501220703,
+   "pos_score_animate": [
+    3.74399995803833,
+    0.032999999821186066,
+    0.0010000000474974513
+   ],
+   "pos_score_inanimate": [
+    17.493000030517578,
+    1.0269999504089355,
+    0.6930000185966492
+   ],
+   "density": 0.002350938506424427,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/14753"
+  },
+  {
+   "feature": 10330,
+   "score_animate": 3.14162278175354,
+   "score_inanimate": 3.073106050491333,
+   "pos_score_animate": [
+    9.053000450134277,
+    0.14000000059604645,
+    0.23100000619888306
+   ],
+   "pos_score_inanimate": [
+    9.053999900817871,
+    0.14100000262260437,
+    0.024000000208616257
+   ],
+   "density": 0.005512545350939035,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/10330"
+  },
+  {
+   "feature": 8759,
+   "score_animate": 2.097796678543091,
+   "score_inanimate": 2.0561916828155518,
+   "pos_score_animate": [
+    6.293000221252441,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    6.073999881744385,
+    0.01899999938905239,
+    0.07500000298023224
+   ],
+   "density": 0.011227757669985294,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/8759"
+  },
+  {
+   "feature": 5831,
+   "score_animate": 1.935691475868225,
+   "score_inanimate": 0.8967814445495605,
+   "pos_score_animate": [
+    5.807000160217285,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    2.690000057220459,
+    0.0,
+    0.0
+   ],
+   "density": 0.004012808669358492,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/5831"
+  },
+  {
+   "feature": 10993,
+   "score_animate": 1.3902987241744995,
+   "score_inanimate": 1.1388018131256104,
+   "pos_score_animate": [
+    4.171000003814697,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.4159998893737793,
+    0.0,
+    0.0
+   ],
+   "density": 0.006931215059012175,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/10993"
+  },
+  {
+   "feature": 5388,
+   "score_animate": 1.3242851495742798,
+   "score_inanimate": 0.7700454592704773,
+   "pos_score_animate": [
+    3.9730000495910645,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    2.309999942779541,
+    0.0,
+    0.0
+   ],
+   "density": 0.012078959494829178,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/5388"
+  },
+  {
+   "feature": 7247,
+   "score_animate": 0.5798456072807312,
+   "score_inanimate": 1.220543384552002,
+   "pos_score_animate": [
+    1.7400000095367432,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.6619999408721924,
+    0.0,
+    0.0
+   ],
+   "density": 0.01179522555321455,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/7247"
+  },
+  {
+   "feature": 15309,
+   "score_animate": 0.8220587372779846,
+   "score_inanimate": 0.8030390739440918,
+   "pos_score_animate": [
+    2.4660000801086426,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    2.4089999198913574,
+    0.0,
+    0.0
+   ],
+   "density": 0.010173888877034187,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/15309"
+  },
+  {
+   "feature": 11718,
+   "score_animate": 0.4677773714065552,
+   "score_inanimate": 1.047141194343567,
+   "pos_score_animate": [
+    1.402999997138977,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.138000011444092,
+    0.004000000189989805,
+    0.0
+   ],
+   "density": 0.016821369528770447,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/11718"
+  },
+  {
+   "feature": 570,
+   "score_animate": 0.6676592826843262,
+   "score_inanimate": 0.7377386689186096,
+   "pos_score_animate": [
+    0.8209999799728394,
+    0.6169999837875366,
+    0.5649999976158142
+   ],
+   "pos_score_inanimate": [
+    0.824999988079071,
+    0.6850000023841858,
+    0.703000009059906
+   ],
+   "density": 0.036155812442302704,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/1-gemmascope-res-16k/570"
+  }
+ ],
+ "2": [
+  {
+   "feature": 5572,
+   "score_animate": 4.869879722595215,
+   "score_inanimate": 4.8832573890686035,
+   "pos_score_animate": [
+    0.0,
+    0.11900000274181366,
+    14.489999771118164
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.03400000184774399,
+    14.616000175476074
+   ],
+   "density": 0.01114669069647789,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/5572"
+  },
+  {
+   "feature": 3417,
+   "score_animate": 1.1785669326782227,
+   "score_inanimate": 4.998828411102295,
+   "pos_score_animate": [
+    0.7720000147819519,
+    1.3650000095367432,
+    1.3980000019073486
+   ],
+   "pos_score_inanimate": [
+    5.125,
+    3.941999912261963,
+    5.929999828338623
+   ],
+   "density": 0.009160553105175495,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/3417"
+  },
+  {
+   "feature": 2252,
+   "score_animate": 3.067091226577759,
+   "score_inanimate": 3.067091226577759,
+   "pos_score_animate": [
+    8.717000007629395,
+    0.48500001430511475,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.717000007629395,
+    0.48500001430511475,
+    0.0
+   ],
+   "density": 0.003891208441928029,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/2252"
+  },
+  {
+   "feature": 15320,
+   "score_animate": 2.418393611907959,
+   "score_inanimate": 2.3953068256378174,
+   "pos_score_animate": [
+    7.255000114440918,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    7.185999870300293,
+    0.0,
+    0.0
+   ],
+   "density": 0.006039479747414589,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/15320"
+  },
+  {
+   "feature": 8428,
+   "score_animate": 1.537286639213562,
+   "score_inanimate": 2.392352819442749,
+   "pos_score_animate": [
+    4.611999988555908,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    7.105999946594238,
+    0.07100000232458115,
+    0.0
+   ],
+   "density": 0.008957886137068272,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/8428"
+  },
+  {
+   "feature": 10127,
+   "score_animate": 1.7563625574111938,
+   "score_inanimate": 1.2512651681900024,
+   "pos_score_animate": [
+    5.269000053405762,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.740000009536743,
+    0.0,
+    0.014000000432133675
+   ],
+   "density": 0.006606947630643845,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/10127"
+  },
+  {
+   "feature": 7955,
+   "score_animate": 0.8448551297187805,
+   "score_inanimate": 1.7301417589187622,
+   "pos_score_animate": [
+    2.5350000858306885,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    5.190000057220459,
+    0.0,
+    0.0
+   ],
+   "density": 0.002310405019670725,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/7955"
+  },
+  {
+   "feature": 7817,
+   "score_animate": 1.1331032514572144,
+   "score_inanimate": 0.9569143652915955,
+   "pos_score_animate": [
+    0.6790000200271606,
+    0.44200000166893005,
+    2.2790000438690186
+   ],
+   "pos_score_inanimate": [
+    0.6779999732971191,
+    0.44600000977516174,
+    1.746999979019165
+   ],
+   "density": 0.02046937681734562,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/7817"
+  },
+  {
+   "feature": 12778,
+   "score_animate": 0.8151975274085999,
+   "score_inanimate": 1.025329351425171,
+   "pos_score_animate": [
+    2.446000099182129,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.0759999752044678,
+    0.0,
+    0.0
+   ],
+   "density": 0.002188804792240262,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/12778"
+  },
+  {
+   "feature": 12048,
+   "score_animate": 0.7676434516906738,
+   "score_inanimate": 1.0668808221817017,
+   "pos_score_animate": [
+    2.302999973297119,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.2009999752044678,
+    0.0,
+    0.0
+   ],
+   "density": 0.004134409129619598,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/2-gemmascope-res-16k/12048"
+  }
+ ],
+ "3": [
+  {
+   "feature": 2405,
+   "score_animate": 9.053757667541504,
+   "score_inanimate": 7.603706359863281,
+   "pos_score_animate": [
+    27.06999969482422,
+    0.09099999815225601,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    22.68600082397461,
+    0.125,
+    0.0
+   ],
+   "density": 0.00247253873385489,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/2405"
+  },
+  {
+   "feature": 1559,
+   "score_animate": 4.486917018890381,
+   "score_inanimate": 4.39131498336792,
+   "pos_score_animate": [
+    12.932000160217285,
+    0.5289999842643738,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.579000473022461,
+    0.5950000286102295,
+    0.0
+   ],
+   "density": 0.0034453407861292362,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/1559"
+  },
+  {
+   "feature": 8210,
+   "score_animate": 3.7077014446258545,
+   "score_inanimate": 4.994756698608398,
+   "pos_score_animate": [
+    11.123000144958496,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    14.984000205993652,
+    0.0,
+    0.0
+   ],
+   "density": 0.004661343526095152,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/8210"
+  },
+  {
+   "feature": 454,
+   "score_animate": 3.8370373249053955,
+   "score_inanimate": 3.2506701946258545,
+   "pos_score_animate": [
+    11.51099967956543,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    9.751999855041504,
+    0.0,
+    0.0
+   ],
+   "density": 0.00526934489607811,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/454"
+  },
+  {
+   "feature": 15620,
+   "score_animate": 1.973404884338379,
+   "score_inanimate": 4.986164569854736,
+   "pos_score_animate": [
+    5.896999835968018,
+    0.006000000052154064,
+    0.017999999225139618
+   ],
+   "pos_score_inanimate": [
+    14.057999610900879,
+    0.7009999752044678,
+    0.20000000298023224
+   ],
+   "density": 0.0027562726754695177,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/15620"
+  },
+  {
+   "feature": 14541,
+   "score_animate": 3.448847532272339,
+   "score_inanimate": 3.414034605026245,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    10.347000122070312
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    10.241999626159668
+   ],
+   "density": 0.007093348540365696,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/14541"
+  },
+  {
+   "feature": 2706,
+   "score_animate": 2.6321825981140137,
+   "score_inanimate": 1.3254669904708862,
+   "pos_score_animate": [
+    7.896999835968018,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    3.9760000705718994,
+    0.0,
+    0.0
+   ],
+   "density": 0.003688541240990162,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/2706"
+  },
+  {
+   "feature": 14303,
+   "score_animate": 0.4572336673736572,
+   "score_inanimate": 3.014958620071411,
+   "pos_score_animate": [
+    0.0,
+    0.5559999942779541,
+    0.8159999847412109
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    2.750999927520752,
+    6.294000148773193
+   ],
+   "density": 0.004782943520694971,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/14303"
+  },
+  {
+   "feature": 3453,
+   "score_animate": 1.008175015449524,
+   "score_inanimate": 1.3895827531814575,
+   "pos_score_animate": [
+    3.0250000953674316,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    4.169000148773193,
+    0.0,
+    0.0
+   ],
+   "density": 0.0018240039935335517,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/3453"
+  },
+  {
+   "feature": 4079,
+   "score_animate": 1.3456357717514038,
+   "score_inanimate": 0.9156966209411621,
+   "pos_score_animate": [
+    4.0370001792907715,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    2.746999979019165,
+    0.0,
+    0.0
+   ],
+   "density": 0.006363747175782919,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/3-gemmascope-res-16k/4079"
+  }
+ ],
+ "4": [
+  {
+   "feature": 15516,
+   "score_animate": 5.807817459106445,
+   "score_inanimate": 7.077708721160889,
+   "pos_score_animate": [
+    17.058000564575195,
+    0.36500000953674316,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    20.048999786376953,
+    1.1770000457763672,
+    0.007000000216066837
+   ],
+   "density": 0.0022698715329170227,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/15516"
+  },
+  {
+   "feature": 10243,
+   "score_animate": 2.5524065494537354,
+   "score_inanimate": 5.732786655426025,
+   "pos_score_animate": [
+    0.0,
+    2.315000057220459,
+    5.3429999351501465
+   ],
+   "pos_score_inanimate": [
+    1.809999942779541,
+    3.864000082015991,
+    11.52400016784668
+   ],
+   "density": 0.007093348540365696,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/10243"
+  },
+  {
+   "feature": 15438,
+   "score_animate": 3.9547176361083984,
+   "score_inanimate": 3.641451835632324,
+   "pos_score_animate": [
+    11.20199966430664,
+    0.6620000004768372,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    10.26200008392334,
+    0.6629999876022339,
+    0.0
+   ],
+   "density": 0.00462081003934145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/15438"
+  },
+  {
+   "feature": 13052,
+   "score_animate": 3.3354246616363525,
+   "score_inanimate": 3.876739740371704,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    10.005999565124512
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    11.630000114440918
+   ],
+   "density": 0.009565887041389942,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/13052"
+  },
+  {
+   "feature": 11473,
+   "score_animate": 3.5897693634033203,
+   "score_inanimate": 2.7781505584716797,
+   "pos_score_animate": [
+    10.769000053405762,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.333999633789062,
+    0.0,
+    0.0
+   ],
+   "density": 0.010781889781355858,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/11473"
+  },
+  {
+   "feature": 6281,
+   "score_animate": 2.2588064670562744,
+   "score_inanimate": 3.538113594055176,
+   "pos_score_animate": [
+    6.776000022888184,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    10.61400032043457,
+    0.0,
+    0.0
+   ],
+   "density": 0.0062421467155218124,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/6281"
+  },
+  {
+   "feature": 5387,
+   "score_animate": 2.4034998416900635,
+   "score_inanimate": 3.1509382724761963,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.210000038146973
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    9.45300006866455
+   ],
+   "density": 0.006039479747414589,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/5387"
+  },
+  {
+   "feature": 15620,
+   "score_animate": 1.798613429069519,
+   "score_inanimate": 2.798189401626587,
+   "pos_score_animate": [
+    5.329999923706055,
+    0.06599999964237213,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.045000076293945,
+    0.164000004529953,
+    0.1850000023841858
+   ],
+   "density": 0.0028373394161462784,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/15620"
+  },
+  {
+   "feature": 10615,
+   "score_animate": 2.2095818519592285,
+   "score_inanimate": 2.0697333812713623,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    6.629000186920166
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    6.209000110626221
+   ],
+   "density": 0.005958412773907185,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/10615"
+  },
+  {
+   "feature": 8294,
+   "score_animate": 1.8743356466293335,
+   "score_inanimate": 1.9442625045776367,
+   "pos_score_animate": [
+    4.578000068664551,
+    0.024000000208616257,
+    1.0210000276565552
+   ],
+   "pos_score_inanimate": [
+    4.578000068664551,
+    0.024000000208616257,
+    1.2300000190734863
+   ],
+   "density": 0.00794455036520958,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/4-gemmascope-res-16k/8294"
+  }
+ ],
+ "5": [
+  {
+   "feature": 5945,
+   "score_animate": 2.9648702144622803,
+   "score_inanimate": 8.36578369140625,
+   "pos_score_animate": [
+    0.0,
+    1.1030000448226929,
+    7.791999816894531
+   ],
+   "pos_score_inanimate": [
+    2.941999912261963,
+    5.053999900817871,
+    17.10099983215332
+   ],
+   "density": 0.006485347636044025,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/5945"
+  },
+  {
+   "feature": 15997,
+   "score_animate": 3.8680918216705322,
+   "score_inanimate": 6.321396350860596,
+   "pos_score_animate": [
+    6.5879998207092285,
+    4.506999969482422,
+    0.5080000162124634
+   ],
+   "pos_score_inanimate": [
+    11.630999565124512,
+    7.002999782562256,
+    0.33000001311302185
+   ],
+   "density": 0.00685014808550477,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/15997"
+  },
+  {
+   "feature": 8935,
+   "score_animate": 5.172433376312256,
+   "score_inanimate": 4.876461505889893,
+   "pos_score_animate": [
+    14.22599983215332,
+    1.1469999551773071,
+    0.14499999582767487
+   ],
+   "pos_score_inanimate": [
+    14.621999740600586,
+    0.004999999888241291,
+    0.0020000000949949026
+   ],
+   "density": 0.001702403649687767,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/8935"
+  },
+  {
+   "feature": 14611,
+   "score_animate": 4.931005477905273,
+   "score_inanimate": 4.926159858703613,
+   "pos_score_animate": [
+    12.065999984741211,
+    2.7269999980926514,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.0649995803833,
+    2.7130000591278076,
+    0.0
+   ],
+   "density": 0.00620161322876811,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/14611"
+  },
+  {
+   "feature": 2652,
+   "score_animate": 5.8128437995910645,
+   "score_inanimate": 2.6284518241882324,
+   "pos_score_animate": [
+    12.538999557495117,
+    1.2410000562667847,
+    3.6579999923706055
+   ],
+   "pos_score_inanimate": [
+    6.291999816894531,
+    0.0989999994635582,
+    1.4950000047683716
+   ],
+   "density": 0.007377082481980324,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/2652"
+  },
+  {
+   "feature": 327,
+   "score_animate": 4.245987415313721,
+   "score_inanimate": 4.160760402679443,
+   "pos_score_animate": [
+    12.73799991607666,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.482000350952148,
+    0.0,
+    0.0
+   ],
+   "density": 0.006769081577658653,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/327"
+  },
+  {
+   "feature": 8817,
+   "score_animate": 2.546945095062256,
+   "score_inanimate": 3.450549840927124,
+   "pos_score_animate": [
+    7.640999794006348,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    10.35200023651123,
+    0.0,
+    0.0
+   ],
+   "density": 0.004823477007448673,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/8817"
+  },
+  {
+   "feature": 2590,
+   "score_animate": 2.38401198387146,
+   "score_inanimate": 3.2605762481689453,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.1519999504089355
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    9.781999588012695
+   ],
+   "density": 0.00685014808550477,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/2590"
+  },
+  {
+   "feature": 8603,
+   "score_animate": 1.2281187772750854,
+   "score_inanimate": 4.063750267028809,
+   "pos_score_animate": [
+    3.684000015258789,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    11.538999557495117,
+    0.42800000309944153,
+    0.22300000488758087
+   ],
+   "density": 0.00279680616222322,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/8603"
+  },
+  {
+   "feature": 509,
+   "score_animate": 1.780340313911438,
+   "score_inanimate": 2.7931668758392334,
+   "pos_score_animate": [
+    4.839000225067139,
+    0.0,
+    0.5019999742507935
+   ],
+   "pos_score_inanimate": [
+    8.366999626159668,
+    0.013000000268220901,
+    0.0
+   ],
+   "density": 0.002634672448039055,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/5-gemmascope-res-16k/509"
+  }
+ ],
+ "6": [
+  {
+   "feature": 419,
+   "score_animate": 4.8730788230896,
+   "score_inanimate": 5.879004001617432,
+   "pos_score_animate": [
+    10.194999694824219,
+    4.414999961853027,
+    0.008999999612569809
+   ],
+   "pos_score_inanimate": [
+    12.927000045776367,
+    4.64900016784668,
+    0.061000000685453415
+   ],
+   "density": 0.005553078837692738,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/419"
+  },
+  {
+   "feature": 2745,
+   "score_animate": 4.5325608253479,
+   "score_inanimate": 4.846062660217285,
+   "pos_score_animate": [
+    13.177000045776367,
+    0.4180000126361847,
+    0.0020000000949949026
+   ],
+   "pos_score_inanimate": [
+    14.515999794006348,
+    0.02199999988079071,
+    0.0
+   ],
+   "density": 0.0012970694806426764,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/2745"
+  },
+  {
+   "feature": 5911,
+   "score_animate": 3.978717088699341,
+   "score_inanimate": 3.9561288356781006,
+   "pos_score_animate": [
+    9.550999641418457,
+    2.384999990463257,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    9.550999641418457,
+    2.316999912261963,
+    0.0
+   ],
+   "density": 0.004458676557987928,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/5911"
+  },
+  {
+   "feature": 2357,
+   "score_animate": 4.117149829864502,
+   "score_inanimate": 1.01872980594635,
+   "pos_score_animate": [
+    5.511000156402588,
+    0.7179999947547913,
+    6.123000144958496
+   ],
+   "pos_score_inanimate": [
+    1.4110000133514404,
+    0.0,
+    1.6449999809265137
+   ],
+   "density": 0.006404280662536621,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/2357"
+  },
+  {
+   "feature": 7450,
+   "score_animate": 2.666585683822632,
+   "score_inanimate": 2.457087755203247,
+   "pos_score_animate": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    7.370999813079834,
+    0.0,
+    0.0
+   ],
+   "density": 0.010214421898126602,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/7450"
+  },
+  {
+   "feature": 15732,
+   "score_animate": 1.9290376901626587,
+   "score_inanimate": 2.9922797679901123,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    5.7870001792907715
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    8.97700023651123
+   ],
+   "density": 0.006323213689029217,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/15732"
+  },
+  {
+   "feature": 9162,
+   "score_animate": 2.530017614364624,
+   "score_inanimate": 2.2344462871551514,
+   "pos_score_animate": [
+    1.590999960899353,
+    0.4300000071525574,
+    5.568999767303467
+   ],
+   "pos_score_inanimate": [
+    1.590999960899353,
+    0.4300000071525574,
+    4.682000160217285
+   ],
+   "density": 0.01037655584514141,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/9162"
+  },
+  {
+   "feature": 15878,
+   "score_animate": 2.4748761653900146,
+   "score_inanimate": 2.0211305618286133,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.425000190734863
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    6.063000202178955
+   ],
+   "density": 0.005958412773907185,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/15878"
+  },
+  {
+   "feature": 2230,
+   "score_animate": 3.4021108150482178,
+   "score_inanimate": 0.8386536240577698,
+   "pos_score_animate": [
+    9.343999862670898,
+    0.453000009059906,
+    0.4090000092983246
+   ],
+   "pos_score_inanimate": [
+    2.507999897003174,
+    0.0,
+    0.00800000037997961
+   ],
+   "density": 0.0027562726754695177,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/2230"
+  },
+  {
+   "feature": 12330,
+   "score_animate": 1.8027706146240234,
+   "score_inanimate": 2.415752410888672,
+   "pos_score_animate": [
+    5.4079999923706055,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    7.247000217437744,
+    0.0,
+    0.0
+   ],
+   "density": 0.004823477007448673,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/6-gemmascope-res-16k/12330"
+  }
+ ],
+ "7": [
+  {
+   "feature": 9426,
+   "score_animate": 4.628661632537842,
+   "score_inanimate": 5.833964824676514,
+   "pos_score_animate": [
+    11.175999641418457,
+    2.7100000381469727,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    14.767000198364258,
+    2.7219998836517334,
+    0.013000000268220901
+   ],
+   "density": 0.004782943520694971,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/9426"
+  },
+  {
+   "feature": 8935,
+   "score_animate": 4.000360488891602,
+   "score_inanimate": 4.095876216888428,
+   "pos_score_animate": [
+    11.869999885559082,
+    0.13099999725818634,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.282999992370605,
+    0.004999999888241291,
+    0.0
+   ],
+   "density": 0.0018240039935335517,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/8935"
+  },
+  {
+   "feature": 13912,
+   "score_animate": 2.953223943710327,
+   "score_inanimate": 3.8067519664764404,
+   "pos_score_animate": [
+    0.0,
+    1.534000039100647,
+    7.326000213623047
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    2.2980000972747803,
+    9.121999740600586
+   ],
+   "density": 0.009201087057590485,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/13912"
+  },
+  {
+   "feature": 9816,
+   "score_animate": 3.411644697189331,
+   "score_inanimate": 3.2688446044921875,
+   "pos_score_animate": [
+    9.845999717712402,
+    0.3889999985694885,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    9.416999816894531,
+    0.3889999985694885,
+    0.0
+   ],
+   "density": 0.003931741695851088,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/9816"
+  },
+  {
+   "feature": 2605,
+   "score_animate": 3.475245714187622,
+   "score_inanimate": 2.870338201522827,
+   "pos_score_animate": [
+    10.425999641418457,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.611000061035156,
+    0.0,
+    0.0
+   ],
+   "density": 0.01053868979215622,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/2605"
+  },
+  {
+   "feature": 9232,
+   "score_animate": 3.636777639389038,
+   "score_inanimate": 1.5300291776657104,
+   "pos_score_animate": [
+    5.867000102996826,
+    1.2549999952316284,
+    3.7880001068115234
+   ],
+   "pos_score_inanimate": [
+    3.9600000381469727,
+    0.0,
+    0.6299999952316284
+   ],
+   "density": 0.007863483391702175,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/9232"
+  },
+  {
+   "feature": 5032,
+   "score_animate": 3.232861280441284,
+   "score_inanimate": 1.2709251642227173,
+   "pos_score_animate": [
+    0.0,
+    0.5370000004768372,
+    9.161999702453613
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.02199999988079071,
+    3.7899999618530273
+   ],
+   "density": 0.004377609584480524,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/5032"
+  },
+  {
+   "feature": 3308,
+   "score_animate": 2.4217629432678223,
+   "score_inanimate": 1.8280714750289917,
+   "pos_score_animate": [
+    4.177999973297119,
+    1.4199999570846558,
+    1.6679999828338623
+   ],
+   "pos_score_inanimate": [
+    2.361999988555908,
+    0.7369999885559082,
+    2.385999917984009
+   ],
+   "density": 0.0554497204720974,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/3308"
+  },
+  {
+   "feature": 13087,
+   "score_animate": 1.8372188806533813,
+   "score_inanimate": 1.774377465248108,
+   "pos_score_animate": [
+    0.5540000200271606,
+    0.050999999046325684,
+    4.906000137329102
+   ],
+   "pos_score_inanimate": [
+    0.5540000200271606,
+    0.05400000140070915,
+    4.715000152587891
+   ],
+   "density": 0.01102509070187807,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/13087"
+  },
+  {
+   "feature": 8005,
+   "score_animate": 1.8943687677383423,
+   "score_inanimate": 1.51007878780365,
+   "pos_score_animate": [
+    5.183000087738037,
+    0.21699999272823334,
+    0.2840000092983246
+   ],
+   "pos_score_inanimate": [
+    4.307000160217285,
+    0.18299999833106995,
+    0.03999999910593033
+   ],
+   "density": 0.004499209579080343,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/7-gemmascope-res-16k/8005"
+  }
+ ],
+ "8": [
+  {
+   "feature": 9686,
+   "score_animate": 4.371840953826904,
+   "score_inanimate": 4.888588905334473,
+   "pos_score_animate": [
+    12.723999977111816,
+    0.3919999897480011,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    14.24899959564209,
+    0.4169999957084656,
+    0.0
+   ],
+   "density": 0.0031210733577609062,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/9686"
+  },
+  {
+   "feature": 15016,
+   "score_animate": 4.98438835144043,
+   "score_inanimate": 2.7002439498901367,
+   "pos_score_animate": [
+    7.296000003814697,
+    2.434999942779541,
+    5.2220001220703125
+   ],
+   "pos_score_inanimate": [
+    4.616000175476074,
+    0.26100000739097595,
+    3.2239999771118164
+   ],
+   "density": 0.013902963139116764,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/15016"
+  },
+  {
+   "feature": 1720,
+   "score_animate": 0.9567901492118835,
+   "score_inanimate": 6.561625957489014,
+   "pos_score_animate": [
+    2.489000082015991,
+    0.2980000078678131,
+    0.08399999886751175
+   ],
+   "pos_score_inanimate": [
+    14.420000076293945,
+    2.180999994277954,
+    3.0840001106262207
+   ],
+   "density": 0.0029589396435767412,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/1720"
+  },
+  {
+   "feature": 3496,
+   "score_animate": 3.2786762714385986,
+   "score_inanimate": 3.871717691421509,
+   "pos_score_animate": [
+    9.817000389099121,
+    0.01899999938905239,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    11.614999771118164,
+    0.0,
+    0.0
+   ],
+   "density": 0.002188804792240262,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/3496"
+  },
+  {
+   "feature": 9953,
+   "score_animate": 3.530776023864746,
+   "score_inanimate": 3.4023923873901367,
+   "pos_score_animate": [
+    10.592000007629395,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    10.206999778747559,
+    0.0,
+    0.0
+   ],
+   "density": 0.012849094346165657,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/9953"
+  },
+  {
+   "feature": 524,
+   "score_animate": 3.390533447265625,
+   "score_inanimate": 2.7612955570220947,
+   "pos_score_animate": [
+    10.135000228881836,
+    0.03700000047683716,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.246999740600586,
+    0.03700000047683716,
+    0.0
+   ],
+   "density": 0.0030400066170841455,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/524"
+  },
+  {
+   "feature": 12237,
+   "score_animate": 2.6293680667877197,
+   "score_inanimate": 3.4751765727996826,
+   "pos_score_animate": [
+    0.0,
+    1.0130000114440918,
+    6.875
+   ],
+   "pos_score_inanimate": [
+    0.17900000512599945,
+    2.1649999618530273,
+    8.081000328063965
+   ],
+   "density": 0.009606420993804932,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/12237"
+  },
+  {
+   "feature": 15254,
+   "score_animate": 1.7686219215393066,
+   "score_inanimate": 1.8969039916992188,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    5.306000232696533
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    5.690999984741211
+   ],
+   "density": 0.060800131410360336,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/15254"
+  },
+  {
+   "feature": 5091,
+   "score_animate": 1.0998941659927368,
+   "score_inanimate": 2.37406587600708,
+   "pos_score_animate": [
+    0.1379999965429306,
+    0.0,
+    3.1619999408721924
+   ],
+   "pos_score_inanimate": [
+    0.7459999918937683,
+    0.0,
+    6.375999927520752
+   ],
+   "density": 0.015483766794204712,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/5091"
+  },
+  {
+   "feature": 7980,
+   "score_animate": 1.226712942123413,
+   "score_inanimate": 2.2110869884490967,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    3.680000066757202
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    6.632999897003174
+   ],
+   "density": 0.004985610954463482,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/8-gemmascope-res-16k/7980"
+  }
+ ],
+ "9": [
+  {
+   "feature": 8935,
+   "score_animate": 6.459140777587891,
+   "score_inanimate": 10.527926445007324,
+   "pos_score_animate": [
+    16.476999282836914,
+    2.380000114440918,
+    0.5199999809265137
+   ],
+   "pos_score_inanimate": [
+    23.299999237060547,
+    4.39300012588501,
+    3.8910000324249268
+   ],
+   "density": 0.003931741695851088,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/8935"
+  },
+  {
+   "feature": 16251,
+   "score_animate": 4.425721168518066,
+   "score_inanimate": 4.814741134643555,
+   "pos_score_animate": [
+    4.581999778747559,
+    3.5820000171661377,
+    5.11299991607666
+   ],
+   "pos_score_inanimate": [
+    4.581999778747559,
+    3.812000036239624,
+    6.050000190734863
+   ],
+   "density": 0.02030724473297596,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/16251"
+  },
+  {
+   "feature": 409,
+   "score_animate": 2.7133419513702393,
+   "score_inanimate": 2.7131760120391846,
+   "pos_score_animate": [
+    8.140000343322754,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.140000343322754,
+    0.0,
+    0.0
+   ],
+   "density": 0.009606420993804932,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/409"
+  },
+  {
+   "feature": 5960,
+   "score_animate": 4.466917037963867,
+   "score_inanimate": 0.8822495341300964,
+   "pos_score_animate": [
+    4.322999954223633,
+    3.135999917984009,
+    5.940999984741211
+   ],
+   "pos_score_inanimate": [
+    0.16899999976158142,
+    0.0,
+    2.4769999980926514
+   ],
+   "density": 0.007458149455487728,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/5960"
+  },
+  {
+   "feature": 6043,
+   "score_animate": 2.3767995834350586,
+   "score_inanimate": 2.677530527114868,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.130000114440918
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    8.032999992370605
+   ],
+   "density": 0.06051639840006828,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/6043"
+  },
+  {
+   "feature": 12004,
+   "score_animate": 2.5470449924468994,
+   "score_inanimate": 2.4238836765289307,
+   "pos_score_animate": [
+    0.15800000727176666,
+    2.742000102996826,
+    4.741000175476074
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    3.0209999084472656,
+    4.25
+   ],
+   "density": 0.006809614598751068,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/12004"
+  },
+  {
+   "feature": 14298,
+   "score_animate": 1.753226637840271,
+   "score_inanimate": 3.1678478717803955,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    5.260000228881836
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    9.503999710083008
+   ],
+   "density": 0.005390944890677929,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/14298"
+  },
+  {
+   "feature": 1221,
+   "score_animate": 2.6079704761505127,
+   "score_inanimate": 1.60259211063385,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.823999881744385
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    4.808000087738037
+   ],
+   "density": 0.00462081003934145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/1221"
+  },
+  {
+   "feature": 12665,
+   "score_animate": 2.7435810565948486,
+   "score_inanimate": 1.334803581237793,
+   "pos_score_animate": [
+    8.230999946594238,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    4.004000186920166,
+    0.0,
+    0.0
+   ],
+   "density": 0.0033237405586987734,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/12665"
+  },
+  {
+   "feature": 8909,
+   "score_animate": 1.5938836336135864,
+   "score_inanimate": 1.6707992553710938,
+   "pos_score_animate": [
+    4.059000015258789,
+    0.5820000171661377,
+    0.14100000262260437
+   ],
+   "pos_score_inanimate": [
+    4.171999931335449,
+    0.43799999356269836,
+    0.40299999713897705
+   ],
+   "density": 0.005431478377431631,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/9-gemmascope-res-16k/8909"
+  }
+ ],
+ "10": [
+  {
+   "feature": 14298,
+   "score_animate": 4.652950763702393,
+   "score_inanimate": 7.267970561981201,
+   "pos_score_animate": [
+    7.501999855041504,
+    4.968999862670898,
+    1.4880000352859497
+   ],
+   "pos_score_inanimate": [
+    11.29800033569336,
+    7.974999904632568,
+    2.5309998989105225
+   ],
+   "density": 0.005553078837692738,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/14298"
+  },
+  {
+   "feature": 4084,
+   "score_animate": 4.494508743286133,
+   "score_inanimate": 4.526922702789307,
+   "pos_score_animate": [
+    13.260000228881836,
+    0.2240000069141388,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    13.545000076293945,
+    0.03500000014901161,
+    0.0
+   ],
+   "density": 0.0011754692532122135,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/4084"
+  },
+  {
+   "feature": 11993,
+   "score_animate": 1.7833536863327026,
+   "score_inanimate": 6.478586673736572,
+   "pos_score_animate": [
+    4.638999938964844,
+    0.6809999942779541,
+    0.029999999329447746
+   ],
+   "pos_score_inanimate": [
+    13.690999984741211,
+    2.6579999923706055,
+    3.0869998931884766
+   ],
+   "density": 0.0023914717603474855,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/11993"
+  },
+  {
+   "feature": 1871,
+   "score_animate": 3.326418876647949,
+   "score_inanimate": 3.7390830516815186,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    9.979000091552734
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    11.217000007629395
+   ],
+   "density": 0.05666572228074074,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/1871"
+  },
+  {
+   "feature": 1157,
+   "score_animate": 3.412721872329712,
+   "score_inanimate": 3.032303810119629,
+   "pos_score_animate": [
+    7.01200008392334,
+    1.562999963760376,
+    1.6629999876022339
+   ],
+   "pos_score_inanimate": [
+    6.2829999923706055,
+    1.3739999532699585,
+    1.440000057220459
+   ],
+   "density": 0.05236918106675148,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/1157"
+  },
+  {
+   "feature": 11287,
+   "score_animate": 3.541119337081909,
+   "score_inanimate": 2.865980863571167,
+   "pos_score_animate": [
+    3.86299991607666,
+    1.0410000085830688,
+    5.718999862670898
+   ],
+   "pos_score_inanimate": [
+    3.88100004196167,
+    0.18700000643730164,
+    4.53000020980835
+   ],
+   "density": 0.008025617338716984,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/11287"
+  },
+  {
+   "feature": 14222,
+   "score_animate": 2.3897221088409424,
+   "score_inanimate": 3.5043046474456787,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.169000148773193
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    10.512999534606934
+   ],
+   "density": 0.004215475637465715,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/14222"
+  },
+  {
+   "feature": 670,
+   "score_animate": 2.422502279281616,
+   "score_inanimate": 2.636650323867798,
+   "pos_score_animate": [
+    0.0,
+    0.23600000143051147,
+    7.0320000648498535
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.4560000002384186,
+    7.453999996185303
+   ],
+   "density": 0.0062421467155218124,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/670"
+  },
+  {
+   "feature": 15463,
+   "score_animate": 3.67309308052063,
+   "score_inanimate": 0.8089158535003662,
+   "pos_score_animate": [
+    2.9200000762939453,
+    3.7219998836517334,
+    4.376999855041504
+   ],
+   "pos_score_inanimate": [
+    0.1679999977350235,
+    0.0860000029206276,
+    2.1730000972747803
+   ],
+   "density": 0.006120546720921993,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/15463"
+  },
+  {
+   "feature": 8972,
+   "score_animate": 2.2262377738952637,
+   "score_inanimate": 1.8573336601257324,
+   "pos_score_animate": [
+    2.5360000133514404,
+    3.5220000743865967,
+    0.6209999918937683
+   ],
+   "pos_score_inanimate": [
+    2.5350000858306885,
+    2.453000068664551,
+    0.5830000042915344
+   ],
+   "density": 0.012484293431043625,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/10-gemmascope-res-16k/8972"
+  }
+ ],
+ "11": [
+  {
+   "feature": 15813,
+   "score_animate": 7.077337741851807,
+   "score_inanimate": 7.424859523773193,
+   "pos_score_animate": [
+    16.933000564575195,
+    4.229000091552734,
+    0.0689999982714653
+   ],
+   "pos_score_inanimate": [
+    19.08300018310547,
+    2.9609999656677246,
+    0.23100000619888306
+   ],
+   "density": 0.004904543980956078,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/15813"
+  },
+  {
+   "feature": 7685,
+   "score_animate": 4.671419143676758,
+   "score_inanimate": 7.621199131011963,
+   "pos_score_animate": [
+    0.0,
+    11.244999885559082,
+    2.7690000534057617
+   ],
+   "pos_score_inanimate": [
+    0.6290000081062317,
+    15.968000411987305,
+    6.267000198364258
+   ],
+   "density": 0.006647481117397547,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/7685"
+  },
+  {
+   "feature": 5066,
+   "score_animate": 6.676877498626709,
+   "score_inanimate": 3.9829838275909424,
+   "pos_score_animate": [
+    6.896999835968018,
+    2.8429999351501465,
+    10.291000366210938
+   ],
+   "pos_score_inanimate": [
+    4.3420000076293945,
+    0.4350000023841858,
+    7.171999931335449
+   ],
+   "density": 0.0092416200786829,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/5066"
+  },
+  {
+   "feature": 7644,
+   "score_animate": 4.502124309539795,
+   "score_inanimate": 5.777681827545166,
+   "pos_score_animate": [
+    6.053999900817871,
+    2.5269999504089355,
+    4.925000190734863
+   ],
+   "pos_score_inanimate": [
+    7.958000183105469,
+    2.9189999103546143,
+    6.455999851226807
+   ],
+   "density": 0.010700822807848454,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/7644"
+  },
+  {
+   "feature": 206,
+   "score_animate": 1.3729881048202515,
+   "score_inanimate": 6.958015441894531,
+   "pos_score_animate": [
+    3.878000020980835,
+    0.2409999966621399,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    15.861000061035156,
+    2.193000078201294,
+    2.819999933242798
+   ],
+   "density": 0.00247253873385489,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/206"
+  },
+  {
+   "feature": 5179,
+   "score_animate": 3.2883970737457275,
+   "score_inanimate": 3.7575693130493164,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    9.864999771118164
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    11.27299976348877
+   ],
+   "density": 0.05184224620461464,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/5179"
+  },
+  {
+   "feature": 6740,
+   "score_animate": 3.758936882019043,
+   "score_inanimate": 2.814138412475586,
+   "pos_score_animate": [
+    11.277000427246094,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    8.442000389099121,
+    0.0,
+    0.0
+   ],
+   "density": 0.005107210949063301,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/6740"
+  },
+  {
+   "feature": 13756,
+   "score_animate": 3.043553352355957,
+   "score_inanimate": 2.7680070400238037,
+   "pos_score_animate": [
+    2.2100000381469727,
+    5.9120001792907715,
+    1.0080000162124634
+   ],
+   "pos_score_inanimate": [
+    2.2100000381469727,
+    5.160999774932861,
+    0.9330000281333923
+   ],
+   "density": 0.013902963139116764,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/13756"
+  },
+  {
+   "feature": 697,
+   "score_animate": 2.222456693649292,
+   "score_inanimate": 3.076300859451294,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    6.666999816894531
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    9.229000091552734
+   ],
+   "density": 0.00462081003934145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/697"
+  },
+  {
+   "feature": 14812,
+   "score_animate": 3.249469757080078,
+   "score_inanimate": 1.930018424987793,
+   "pos_score_animate": [
+    4.665999889373779,
+    3.0280001163482666,
+    2.055000066757202
+   ],
+   "pos_score_inanimate": [
+    2.7049999237060547,
+    1.409999966621399,
+    1.6740000247955322
+   ],
+   "density": 0.04677556827664375,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/11-gemmascope-res-16k/14812"
+  }
+ ],
+ "12": [
+  {
+   "feature": 3566,
+   "score_animate": 6.943472385406494,
+   "score_inanimate": 7.867900848388672,
+   "pos_score_animate": [
+    16.167999267578125,
+    4.5960001945495605,
+    0.06599999964237213
+   ],
+   "pos_score_inanimate": [
+    19.01099967956543,
+    3.746000051498413,
+    0.847000002861023
+   ],
+   "density": 0.0030805401038378477,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/3566"
+  },
+  {
+   "feature": 4772,
+   "score_animate": 5.910425662994385,
+   "score_inanimate": 5.974948406219482,
+   "pos_score_animate": [
+    5.5279998779296875,
+    5.770999908447266,
+    6.432000160217285
+   ],
+   "pos_score_inanimate": [
+    6.072000026702881,
+    5.576000213623047,
+    6.2769999504089355
+   ],
+   "density": 0.018077906221151352,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/4772"
+  },
+  {
+   "feature": 15867,
+   "score_animate": 4.575049877166748,
+   "score_inanimate": 5.670472621917725,
+   "pos_score_animate": [
+    0.0,
+    2.941999912261963,
+    10.782999992370605
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    5.1539998054504395,
+    11.857999801635742
+   ],
+   "density": 0.010092821903526783,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/15867"
+  },
+  {
+   "feature": 10721,
+   "score_animate": 2.3068673610687256,
+   "score_inanimate": 7.369383335113525,
+   "pos_score_animate": [
+    5.080999851226807,
+    1.6510000228881836,
+    0.1889999955892563
+   ],
+   "pos_score_inanimate": [
+    14.954999923706055,
+    3.9649999141693115,
+    3.188999891281128
+   ],
+   "density": 0.0033237405586987734,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/10721"
+  },
+  {
+   "feature": 16095,
+   "score_animate": 3.0297136306762695,
+   "score_inanimate": 3.903743028640747,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    9.08899974822998
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    11.711000442504883
+   ],
+   "density": 0.05504438653588295,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/16095"
+  },
+  {
+   "feature": 16258,
+   "score_animate": 2.500854969024658,
+   "score_inanimate": 3.4468069076538086,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.502999782562256
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    10.34000015258789
+   ],
+   "density": 0.004539743065834045,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/16258"
+  },
+  {
+   "feature": 12446,
+   "score_animate": 3.466045379638672,
+   "score_inanimate": 1.9829965829849243,
+   "pos_score_animate": [
+    4.949999809265137,
+    1.4520000219345093,
+    3.996000051498413
+   ],
+   "pos_score_inanimate": [
+    2.065999984741211,
+    0.4729999899864197,
+    3.4100000858306885
+   ],
+   "density": 0.007093348540365696,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/12446"
+  },
+  {
+   "feature": 13149,
+   "score_animate": 2.5841777324676514,
+   "score_inanimate": 2.5839223861694336,
+   "pos_score_animate": [
+    7.752999782562256,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    7.751999855041504,
+    0.0,
+    0.0
+   ],
+   "density": 0.008633619174361229,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/13149"
+  },
+  {
+   "feature": 14124,
+   "score_animate": 2.444776773452759,
+   "score_inanimate": 2.433542013168335,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    7.334000110626221
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    7.301000118255615
+   ],
+   "density": 0.015929633751511574,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/14124"
+  },
+  {
+   "feature": 6272,
+   "score_animate": 2.9106643199920654,
+   "score_inanimate": 1.6385103464126587,
+   "pos_score_animate": [
+    0.824999988079071,
+    2.4070000648498535,
+    5.5
+   ],
+   "pos_score_inanimate": [
+    1.0449999570846558,
+    0.8399999737739563,
+    3.0299999713897705
+   ],
+   "density": 0.008390418253839016,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/6272"
+  }
+ ],
+ "13": [
+  {
+   "feature": 15798,
+   "score_animate": 9.385550498962402,
+   "score_inanimate": 6.1839470863342285,
+   "pos_score_animate": [
+    25.263999938964844,
+    2.8559999465942383,
+    0.03700000047683716
+   ],
+   "pos_score_inanimate": [
+    18.128999710083008,
+    0.4230000078678131,
+    0.0
+   ],
+   "density": 0.002026671078056097,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/15798"
+  },
+  {
+   "feature": 10590,
+   "score_animate": 8.398531913757324,
+   "score_inanimate": 5.333919048309326,
+   "pos_score_animate": [
+    10.10200023651123,
+    5.849999904632568,
+    9.243000030517578
+   ],
+   "pos_score_inanimate": [
+    7.6620001792907715,
+    3.069999933242798,
+    5.269999980926514
+   ],
+   "density": 0.009403754025697708,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/10590"
+  },
+  {
+   "feature": 10982,
+   "score_animate": 1.4974159002304077,
+   "score_inanimate": 10.39880657196045,
+   "pos_score_animate": [
+    2.4570000171661377,
+    1.5989999771118164,
+    0.4359999895095825
+   ],
+   "pos_score_inanimate": [
+    17.69300079345703,
+    5.605999946594238,
+    7.8979997634887695
+   ],
+   "density": 0.003404807299375534,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/10982"
+  },
+  {
+   "feature": 13476,
+   "score_animate": 5.388267993927002,
+   "score_inanimate": 6.209483623504639,
+   "pos_score_animate": [
+    15.751999855041504,
+    0.4129999876022339,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    18.506000518798828,
+    0.12300000339746475,
+    0.0
+   ],
+   "density": 0.003566941013559699,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/13476"
+  },
+  {
+   "feature": 11184,
+   "score_animate": 5.351669788360596,
+   "score_inanimate": 5.34696626663208,
+   "pos_score_animate": [
+    14.515999794006348,
+    1.5390000343322754,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    14.515999794006348,
+    1.5240000486373901,
+    0.0
+   ],
+   "density": 0.004580276552587748,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/11184"
+  },
+  {
+   "feature": 12227,
+   "score_animate": 2.99056077003479,
+   "score_inanimate": 6.754289150238037,
+   "pos_score_animate": [
+    0.21400000154972076,
+    6.327000141143799,
+    2.430999994277954
+   ],
+   "pos_score_inanimate": [
+    2.367000102996826,
+    11.569000244140625,
+    6.327000141143799
+   ],
+   "density": 0.0065664141438901424,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/12227"
+  },
+  {
+   "feature": 6577,
+   "score_animate": 3.812079668045044,
+   "score_inanimate": 4.873258113861084,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    11.435999870300293
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    14.619999885559082
+   ],
+   "density": 0.047302503138780594,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/6577"
+  },
+  {
+   "feature": 6272,
+   "score_animate": 4.414699077606201,
+   "score_inanimate": 3.537188768386841,
+   "pos_score_animate": [
+    13.244000434875488,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    10.612000465393066,
+    0.0,
+    0.0
+   ],
+   "density": 0.011227757669985294,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/6272"
+  },
+  {
+   "feature": 12442,
+   "score_animate": 3.5495691299438477,
+   "score_inanimate": 4.3114705085754395,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    10.64900016784668
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    12.934000015258789
+   ],
+   "density": 0.005188277922570705,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/12442"
+  },
+  {
+   "feature": 11240,
+   "score_animate": 3.116651773452759,
+   "score_inanimate": 4.143110752105713,
+   "pos_score_animate": [
+    0.0,
+    9.208999633789062,
+    0.14100000262260437
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    12.381999969482422,
+    0.04699999839067459
+   ],
+   "density": 0.008106684312224388,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/13-gemmascope-res-16k/11240"
+  }
+ ],
+ "14": [
+  {
+   "feature": 167,
+   "score_animate": 8.465572357177734,
+   "score_inanimate": 10.039819717407227,
+   "pos_score_animate": [
+    22.545000076293945,
+    2.8519999980926514,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    28.202999114990234,
+    1.8940000534057617,
+    0.02199999988079071
+   ],
+   "density": 0.00247253873385489,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/167"
+  },
+  {
+   "feature": 11067,
+   "score_animate": 9.080798149108887,
+   "score_inanimate": 7.314121246337891,
+   "pos_score_animate": [
+    27.242000579833984,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    21.941999435424805,
+    0.0,
+    0.0
+   ],
+   "density": 0.010011754930019379,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/11067"
+  },
+  {
+   "feature": 4660,
+   "score_animate": 7.616342067718506,
+   "score_inanimate": 6.735988616943359,
+   "pos_score_animate": [
+    22.610000610351562,
+    0.23999999463558197,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    20.173999786376953,
+    0.03400000184774399,
+    0.0
+   ],
+   "density": 0.0011349357664585114,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/4660"
+  },
+  {
+   "feature": 12655,
+   "score_animate": 6.527926921844482,
+   "score_inanimate": 5.263089656829834,
+   "pos_score_animate": [
+    18.799999237060547,
+    0.7829999923706055,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    15.005999565124512,
+    0.7829999923706055,
+    0.0
+   ],
+   "density": 0.003729074727743864,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/12655"
+  },
+  {
+   "feature": 16115,
+   "score_animate": 6.828135013580322,
+   "score_inanimate": 3.403043031692505,
+   "pos_score_animate": [
+    0.23499999940395355,
+    12.15999984741211,
+    8.09000015258789
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    7.021999835968018,
+    3.187000036239624
+   ],
+   "density": 0.0037696082144975662,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/16115"
+  },
+  {
+   "feature": 2852,
+   "score_animate": 4.335076808929443,
+   "score_inanimate": 5.134554862976074,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    13.005000114440918
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    15.404000282287598
+   ],
+   "density": 0.04868064075708389,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/2852"
+  },
+  {
+   "feature": 8938,
+   "score_animate": 1.7861906290054321,
+   "score_inanimate": 5.799617767333984,
+   "pos_score_animate": [
+    0.0,
+    4.923999786376953,
+    0.4350000023841858
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    13.050000190734863,
+    4.348999977111816
+   ],
+   "density": 0.004580276552587748,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/8938"
+  },
+  {
+   "feature": 11930,
+   "score_animate": 3.154573678970337,
+   "score_inanimate": 3.7166965007781982,
+   "pos_score_animate": [
+    9.46399974822998,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    11.149999618530273,
+    0.0,
+    0.0
+   ],
+   "density": 0.032629404217004776,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/11930"
+  },
+  {
+   "feature": 8816,
+   "score_animate": 2.686089277267456,
+   "score_inanimate": 3.6307199001312256,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    8.057999610900879
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    10.892000198364258
+   ],
+   "density": 0.006728548090904951,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/8816"
+  },
+  {
+   "feature": 1252,
+   "score_animate": 2.678812265396118,
+   "score_inanimate": 3.1730594635009766,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    8.03600025177002
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    9.519000053405762
+   ],
+   "density": 0.005431478377431631,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/14-gemmascope-res-16k/1252"
+  }
+ ],
+ "15": [
+  {
+   "feature": 14594,
+   "score_animate": 10.655845642089844,
+   "score_inanimate": 8.898077964782715,
+   "pos_score_animate": [
+    31.968000411987305,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    26.694000244140625,
+    0.0,
+    0.0
+   ],
+   "density": 0.01102509070187807,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/14594"
+  },
+  {
+   "feature": 12174,
+   "score_animate": 9.157048225402832,
+   "score_inanimate": 10.3775053024292,
+   "pos_score_animate": [
+    22.410999298095703,
+    5.059999942779541,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    29.566999435424805,
+    1.5609999895095825,
+    0.004000000189989805
+   ],
+   "density": 0.0019456042209640145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/12174"
+  },
+  {
+   "feature": 8759,
+   "score_animate": 9.857295989990234,
+   "score_inanimate": 8.98996639251709,
+   "pos_score_animate": [
+    0.0,
+    20.57699966430664,
+    8.994999885559082
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    20.84000015258789,
+    6.130000114440918
+   ],
+   "density": 0.008957886137068272,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/8759"
+  },
+  {
+   "feature": 11868,
+   "score_animate": 8.178403854370117,
+   "score_inanimate": 7.821911334991455,
+   "pos_score_animate": [
+    24.53499984741211,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    23.465999603271484,
+    0.0,
+    0.0
+   ],
+   "density": 0.0307648666203022,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/11868"
+  },
+  {
+   "feature": 14395,
+   "score_animate": 6.833726406097412,
+   "score_inanimate": 8.701081275939941,
+   "pos_score_animate": [
+    19.575000762939453,
+    0.9259999990463257,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    25.386999130249023,
+    0.6859999895095825,
+    0.029999999329447746
+   ],
+   "density": 0.0019456042209640145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/14395"
+  },
+  {
+   "feature": 14137,
+   "score_animate": 6.264564514160156,
+   "score_inanimate": 5.784612655639648,
+   "pos_score_animate": [
+    0.0,
+    16.31800079345703,
+    2.4760000705718994
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    16.334999084472656,
+    1.0190000534057617
+   ],
+   "density": 0.004742410499602556,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/14137"
+  },
+  {
+   "feature": 10262,
+   "score_animate": 5.8696722984313965,
+   "score_inanimate": 5.8421549797058105,
+   "pos_score_animate": [
+    17.14699935913086,
+    0.4620000123977661,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    17.054000854492188,
+    0.4620000123977661,
+    0.010999999940395355
+   ],
+   "density": 0.0032832070719450712,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/10262"
+  },
+  {
+   "feature": 13574,
+   "score_animate": 5.525251388549805,
+   "score_inanimate": 5.725446701049805,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    16.576000213623047
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    17.176000595092773
+   ],
+   "density": 0.05609825626015663,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/13574"
+  },
+  {
+   "feature": 12510,
+   "score_animate": 5.236399173736572,
+   "score_inanimate": 3.5913636684417725,
+   "pos_score_animate": [
+    0.0,
+    0.01899999938905239,
+    15.6899995803833
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    10.77400016784668
+   ],
+   "density": 0.003729074727743864,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/12510"
+  },
+  {
+   "feature": 9899,
+   "score_animate": 5.4062652587890625,
+   "score_inanimate": 3.2484524250030518,
+   "pos_score_animate": [
+    2.515000104904175,
+    5.640999794006348,
+    8.062999725341797
+   ],
+   "pos_score_inanimate": [
+    1.6710000038146973,
+    4.2870001792907715,
+    3.7880001068115234
+   ],
+   "density": 0.004256009124219418,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/15-gemmascope-res-16k/9899"
+  }
+ ],
+ "16": [
+  {
+   "feature": 10715,
+   "score_animate": 9.51002025604248,
+   "score_inanimate": 11.461697578430176,
+   "pos_score_animate": [
+    23.989999771118164,
+    4.539999961853027,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    32.34700012207031,
+    2.0380001068115234,
+    0.0
+   ],
+   "density": 0.0016618702793493867,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/10715"
+  },
+  {
+   "feature": 74,
+   "score_animate": 4.46823263168335,
+   "score_inanimate": 14.42999267578125,
+   "pos_score_animate": [
+    0.0,
+    9.182000160217285,
+    4.2220001220703125
+   ],
+   "pos_score_inanimate": [
+    5.131999969482422,
+    22.10300064086914,
+    16.055999755859375
+   ],
+   "density": 0.004458676557987928,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/74"
+  },
+  {
+   "feature": 9616,
+   "score_animate": 7.0157999992370605,
+   "score_inanimate": 8.11843204498291,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    21.047000885009766
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    24.354999542236328
+   ],
+   "density": 0.005715212319046259,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/9616"
+  },
+  {
+   "feature": 14816,
+   "score_animate": 5.024346351623535,
+   "score_inanimate": 10.08497428894043,
+   "pos_score_animate": [
+    0.0,
+    14.621000289916992,
+    0.4519999921321869
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    27.775999069213867,
+    2.4790000915527344
+   ],
+   "density": 0.0029184063896536827,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/14816"
+  },
+  {
+   "feature": 11232,
+   "score_animate": 6.4095892906188965,
+   "score_inanimate": 6.947519779205322,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    19.229000091552734
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    20.843000411987305
+   ],
+   "density": 0.04746463522315025,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/11232"
+  },
+  {
+   "feature": 4364,
+   "score_animate": 6.19978141784668,
+   "score_inanimate": 6.020188808441162,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    18.599000930786133
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    18.06100082397461
+   ],
+   "density": 0.006080013234168291,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/4364"
+  },
+  {
+   "feature": 12817,
+   "score_animate": 6.518234729766846,
+   "score_inanimate": 4.444742202758789,
+   "pos_score_animate": [
+    19.55500030517578,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    13.333999633789062,
+    0.0,
+    0.0
+   ],
+   "density": 0.005715212319046259,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/12817"
+  },
+  {
+   "feature": 9759,
+   "score_animate": 4.331151962280273,
+   "score_inanimate": 5.908406734466553,
+   "pos_score_animate": [
+    12.769000053405762,
+    0.2240000069141388,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    17.663999557495117,
+    0.035999998450279236,
+    0.026000000536441803
+   ],
+   "density": 0.004985610954463482,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/9759"
+  },
+  {
+   "feature": 14364,
+   "score_animate": 4.230325222015381,
+   "score_inanimate": 4.230470180511475,
+   "pos_score_animate": [
+    12.690999984741211,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.690999984741211,
+    0.0,
+    0.0
+   ],
+   "density": 0.004864010494202375,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/14364"
+  },
+  {
+   "feature": 12358,
+   "score_animate": 5.8931121826171875,
+   "score_inanimate": 1.8974539041519165,
+   "pos_score_animate": [
+    0.0,
+    11.35200023651123,
+    6.328000068664551
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    2.5759999752044678,
+    3.115999937057495
+   ],
+   "density": 0.006606947630643845,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/16-gemmascope-res-16k/12358"
+  }
+ ],
+ "17": [
+  {
+   "feature": 10064,
+   "score_animate": 14.161938667297363,
+   "score_inanimate": 13.89232349395752,
+   "pos_score_animate": [
+    7.520999908447266,
+    30.312000274658203,
+    4.6529998779296875
+   ],
+   "pos_score_inanimate": [
+    9.152999877929688,
+    25.301000595092773,
+    7.2230000495910645
+   ],
+   "density": 0.006728548090904951,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/10064"
+  },
+  {
+   "feature": 10830,
+   "score_animate": 14.411406517028809,
+   "score_inanimate": 12.414078712463379,
+   "pos_score_animate": [
+    43.23400115966797,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    37.242000579833984,
+    0.0,
+    0.0
+   ],
+   "density": 0.011308824643492699,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/10830"
+  },
+  {
+   "feature": 2665,
+   "score_animate": 3.6810452938079834,
+   "score_inanimate": 21.560400009155273,
+   "pos_score_animate": [
+    0.0,
+    10.0,
+    1.0429999828338623
+   ],
+   "pos_score_inanimate": [
+    15.78600025177002,
+    36.55799865722656,
+    12.336999893188477
+   ],
+   "density": 0.00397227518260479,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/2665"
+  },
+  {
+   "feature": 2439,
+   "score_animate": 11.271483421325684,
+   "score_inanimate": 13.900490760803223,
+   "pos_score_animate": [
+    28.55500030517578,
+    5.260000228881836,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    38.08599853515625,
+    3.6080000400543213,
+    0.007000000216066837
+   ],
+   "density": 0.001702403649687767,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/2439"
+  },
+  {
+   "feature": 1007,
+   "score_animate": 11.2225980758667,
+   "score_inanimate": 9.983577728271484,
+   "pos_score_animate": [
+    33.667999267578125,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    29.951000213623047,
+    0.0,
+    0.0
+   ],
+   "density": 0.03173767030239105,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/1007"
+  },
+  {
+   "feature": 5115,
+   "score_animate": 7.119250774383545,
+   "score_inanimate": 7.945101261138916,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    21.357999801635742
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    23.834999084472656
+   ],
+   "density": 0.004742410499602556,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/5115"
+  },
+  {
+   "feature": 5413,
+   "score_animate": 10.406439781188965,
+   "score_inanimate": 3.6278202533721924,
+   "pos_score_animate": [
+    18.298999786376953,
+    12.902000427246094,
+    0.017999999225139618
+   ],
+   "pos_score_inanimate": [
+    9.880000114440918,
+    0.9980000257492065,
+    0.006000000052154064
+   ],
+   "density": 0.004053342156112194,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/5413"
+  },
+  {
+   "feature": 1092,
+   "score_animate": 5.874264240264893,
+   "score_inanimate": 7.1311187744140625,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    17.62299919128418
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    21.39299964904785
+   ],
+   "density": 0.04766730219125748,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/1092"
+  },
+  {
+   "feature": 834,
+   "score_animate": 6.3881072998046875,
+   "score_inanimate": 5.992851257324219,
+   "pos_score_animate": [
+    18.743000030517578,
+    0.42100000381469727,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    17.899999618530273,
+    0.07900000363588333,
+    0.0
+   ],
+   "density": 0.0029589396435767412,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/834"
+  },
+  {
+   "feature": 5012,
+   "score_animate": 5.062147617340088,
+   "score_inanimate": 4.748401641845703,
+   "pos_score_animate": [
+    15.164999961853027,
+    0.020999999716877937,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    14.213000297546387,
+    0.020999999716877937,
+    0.010999999940395355
+   ],
+   "density": 0.0032832070719450712,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/17-gemmascope-res-16k/5012"
+  }
+ ],
+ "18": [
+  {
+   "feature": 755,
+   "score_animate": 12.25285816192627,
+   "score_inanimate": 16.014598846435547,
+   "pos_score_animate": [
+    2.319999933242798,
+    31.059999465942383,
+    3.378000020980835
+   ],
+   "pos_score_inanimate": [
+    8.869999885559082,
+    34.422000885009766,
+    4.751999855041504
+   ],
+   "density": 0.004985610954463482,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/755"
+  },
+  {
+   "feature": 2439,
+   "score_animate": 8.78937816619873,
+   "score_inanimate": 13.646622657775879,
+   "pos_score_animate": [
+    25.761999130249023,
+    0.6060000061988831,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    39.12900161743164,
+    1.8109999895095825,
+    0.0
+   ],
+   "density": 0.002026671078056097,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/2439"
+  },
+  {
+   "feature": 10890,
+   "score_animate": 8.744757652282715,
+   "score_inanimate": 9.270248413085938,
+   "pos_score_animate": [
+    13.373000144958496,
+    12.204999923706055,
+    0.656000018119812
+   ],
+   "pos_score_inanimate": [
+    14.145999908447266,
+    12.355999946594238,
+    1.309000015258789
+   ],
+   "density": 0.012930161319673061,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/10890"
+  },
+  {
+   "feature": 1700,
+   "score_animate": 9.87773609161377,
+   "score_inanimate": 7.2705559730529785,
+   "pos_score_animate": [
+    29.632999420166016,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    21.812000274658203,
+    0.0,
+    0.0
+   ],
+   "density": 0.008957886137068272,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/1700"
+  },
+  {
+   "feature": 9251,
+   "score_animate": 10.22631549835205,
+   "score_inanimate": 6.62877893447876,
+   "pos_score_animate": [
+    30.679000854492188,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    19.88599967956543,
+    0.0,
+    0.0
+   ],
+   "density": 0.002634672448039055,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/9251"
+  },
+  {
+   "feature": 2471,
+   "score_animate": 7.683046817779541,
+   "score_inanimate": 8.541022300720215,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    23.048999786376953
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    25.62299919128418
+   ],
+   "density": 0.005634145345538855,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/2471"
+  },
+  {
+   "feature": 6445,
+   "score_animate": 6.971282482147217,
+   "score_inanimate": 8.441904067993164,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    20.913999557495117
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    25.326000213623047
+   ],
+   "density": 0.04641076549887657,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/6445"
+  },
+  {
+   "feature": 10609,
+   "score_animate": 7.175361156463623,
+   "score_inanimate": 5.343967914581299,
+   "pos_score_animate": [
+    0.0,
+    0.23499999940395355,
+    21.291000366210938
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    16.031999588012695
+   ],
+   "density": 0.00847148522734642,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/10609"
+  },
+  {
+   "feature": 6873,
+   "score_animate": 4.883776664733887,
+   "score_inanimate": 5.430459499359131,
+   "pos_score_animate": [
+    14.651000022888184,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    16.291000366210938,
+    0.0,
+    0.0
+   ],
+   "density": 0.0031210733577609062,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/6873"
+  },
+  {
+   "feature": 7751,
+   "score_animate": 5.142852306365967,
+   "score_inanimate": 4.148796081542969,
+   "pos_score_animate": [
+    15.118000030517578,
+    0.3109999895095825,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    12.015000343322754,
+    0.4320000112056732,
+    0.0
+   ],
+   "density": 0.007296015974134207,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/18-gemmascope-res-16k/7751"
+  }
+ ],
+ "19": [
+  {
+   "feature": 9332,
+   "score_animate": 3.7720882892608643,
+   "score_inanimate": 34.02814865112305,
+   "pos_score_animate": [
+    0.0,
+    10.753000259399414,
+    0.5640000104904175
+   ],
+   "pos_score_inanimate": [
+    16.191999435424805,
+    61.808998107910156,
+    24.08300018310547
+   ],
+   "density": 0.004256009124219418,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/9332"
+  },
+  {
+   "feature": 15322,
+   "score_animate": 9.581869125366211,
+   "score_inanimate": 12.735836029052734,
+   "pos_score_animate": [
+    1.0269999504089355,
+    26.218000411987305,
+    1.5010000467300415
+   ],
+   "pos_score_inanimate": [
+    5.840000152587891,
+    28.729999542236328,
+    3.63700008392334
+   ],
+   "density": 0.0041749426163733006,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/15322"
+  },
+  {
+   "feature": 5465,
+   "score_animate": 6.8891119956970215,
+   "score_inanimate": 12.150792121887207,
+   "pos_score_animate": [
+    20.031999588012695,
+    0.6349999904632568,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    34.33399963378906,
+    2.0460000038146973,
+    0.07199999690055847
+   ],
+   "density": 0.004215475637465715,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/5465"
+  },
+  {
+   "feature": 16222,
+   "score_animate": 11.369414329528809,
+   "score_inanimate": 7.0982842445373535,
+   "pos_score_animate": [
+    34.108001708984375,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    21.295000076293945,
+    0.0,
+    0.0
+   ],
+   "density": 0.010092821903526783,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/16222"
+  },
+  {
+   "feature": 4033,
+   "score_animate": 13.22232723236084,
+   "score_inanimate": 2.873080253601074,
+   "pos_score_animate": [
+    11.897000312805176,
+    10.680000305175781,
+    17.09000015258789
+   ],
+   "pos_score_inanimate": [
+    1.3480000495910645,
+    0.9200000166893005,
+    6.35099983215332
+   ],
+   "density": 0.007741883397102356,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/4033"
+  },
+  {
+   "feature": 14780,
+   "score_animate": 7.237957000732422,
+   "score_inanimate": 8.004515647888184,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    21.714000701904297
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    24.013999938964844
+   ],
+   "density": 0.005390944890677929,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/14780"
+  },
+  {
+   "feature": 11235,
+   "score_animate": 5.860069274902344,
+   "score_inanimate": 6.523815155029297,
+   "pos_score_animate": [
+    8.833000183105469,
+    8.532999992370605,
+    0.21400000154972076
+   ],
+   "pos_score_inanimate": [
+    10.25100040435791,
+    9.060999870300293,
+    0.2590000033378601
+   ],
+   "density": 0.012484293431043625,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/11235"
+  },
+  {
+   "feature": 6740,
+   "score_animate": 6.032725811004639,
+   "score_inanimate": 6.030724048614502,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    18.097999572753906
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    18.091999053955078
+   ],
+   "density": 0.0451136976480484,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/6740"
+  },
+  {
+   "feature": 9901,
+   "score_animate": 8.083998680114746,
+   "score_inanimate": 2.5548737049102783,
+   "pos_score_animate": [
+    23.815000534057617,
+    0.19900000095367432,
+    0.23800000548362732
+   ],
+   "pos_score_inanimate": [
+    7.638999938964844,
+    0.0,
+    0.02500000037252903
+   ],
+   "density": 0.010619756765663624,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/9901"
+  },
+  {
+   "feature": 5758,
+   "score_animate": 7.562083721160889,
+   "score_inanimate": 2.4446160793304443,
+   "pos_score_animate": [
+    8.142999649047852,
+    11.550999641418457,
+    2.992000102996826
+   ],
+   "pos_score_inanimate": [
+    2.382999897003174,
+    1.2070000171661377,
+    3.74399995803833
+   ],
+   "density": 0.0065664141438901424,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/19-gemmascope-res-16k/5758"
+  }
+ ],
+ "20": [
+  {
+   "feature": 9619,
+   "score_animate": 9.940411567687988,
+   "score_inanimate": 10.649853706359863,
+   "pos_score_animate": [
+    0.0,
+    29.09000015258789,
+    0.7319999933242798
+   ],
+   "pos_score_inanimate": [
+    0.4129999876022339,
+    30.775999069213867,
+    0.7599999904632568
+   ],
+   "density": 0.0065664141438901424,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/9619"
+  },
+  {
+   "feature": 16215,
+   "score_animate": 3.953484535217285,
+   "score_inanimate": 15.134490966796875,
+   "pos_score_animate": [
+    0.0,
+    11.574999809265137,
+    0.2849999964237213
+   ],
+   "pos_score_inanimate": [
+    12.706000328063965,
+    27.170000076293945,
+    5.5279998779296875
+   ],
+   "density": 0.0027562726754695177,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/16215"
+  },
+  {
+   "feature": 2699,
+   "score_animate": 15.437420845031738,
+   "score_inanimate": 2.7281267642974854,
+   "pos_score_animate": [
+    0.0,
+    36.96799850463867,
+    9.343999862670898
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0860000029206276,
+    8.098999977111816
+   ],
+   "density": 0.00976855494081974,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/2699"
+  },
+  {
+   "feature": 2885,
+   "score_animate": 11.980792045593262,
+   "score_inanimate": 5.822132587432861,
+   "pos_score_animate": [
+    35.94200134277344,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    17.465999603271484,
+    0.0,
+    0.0
+   ],
+   "density": 0.01126829069107771,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/2885"
+  },
+  {
+   "feature": 5116,
+   "score_animate": 7.200342655181885,
+   "score_inanimate": 9.12160587310791,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    21.60099983215332
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    27.364999771118164
+   ],
+   "density": 0.007863483391702175,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/5116"
+  },
+  {
+   "feature": 11802,
+   "score_animate": 6.879726409912109,
+   "score_inanimate": 8.949409484863281,
+   "pos_score_animate": [
+    10.701000213623047,
+    9.555999755859375,
+    0.38199999928474426
+   ],
+   "pos_score_inanimate": [
+    12.473999977111816,
+    14.04800033569336,
+    0.3269999921321869
+   ],
+   "density": 0.0143488310277462,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/11802"
+  },
+  {
+   "feature": 13415,
+   "score_animate": 8.00499153137207,
+   "score_inanimate": 7.749528884887695,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    24.014999389648438
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    23.249000549316406
+   ],
+   "density": 0.005958412773907185,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/13415"
+  },
+  {
+   "feature": 1548,
+   "score_animate": 6.89672327041626,
+   "score_inanimate": 6.69268274307251,
+   "pos_score_animate": [
+    0.38100001215934753,
+    6.379000186920166,
+    13.930000305175781
+   ],
+   "pos_score_inanimate": [
+    2.6649999618530273,
+    5.034999847412109,
+    12.378999710083008
+   ],
+   "density": 0.07291962206363678,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/1548"
+  },
+  {
+   "feature": 456,
+   "score_animate": 4.851113319396973,
+   "score_inanimate": 8.45511245727539,
+   "pos_score_animate": [
+    14.402000427246094,
+    0.1509999930858612,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    25.194000244140625,
+    0.17100000381469727,
+    0.0
+   ],
+   "density": 0.007377082481980324,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/456"
+  },
+  {
+   "feature": 11864,
+   "score_animate": 7.624311923980713,
+   "score_inanimate": 5.615891933441162,
+   "pos_score_animate": [
+    0.0,
+    5.460000038146973,
+    17.413000106811523
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    2.5190000534057617,
+    14.329000473022461
+   ],
+   "density": 0.03708808124065399,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/20-gemmascope-res-16k/11864"
+  }
+ ],
+ "21": [
+  {
+   "feature": 6638,
+   "score_animate": 16.72464942932129,
+   "score_inanimate": 10.638577461242676,
+   "pos_score_animate": [
+    50.17399978637695,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    31.916000366210938,
+    0.0,
+    0.0
+   ],
+   "density": 0.009687487967312336,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/6638"
+  },
+  {
+   "feature": 8040,
+   "score_animate": 7.680246353149414,
+   "score_inanimate": 13.858412742614746,
+   "pos_score_animate": [
+    23.041000366210938,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    41.38100051879883,
+    0.1940000057220459,
+    0.0
+   ],
+   "density": 0.004904543980956078,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/8040"
+  },
+  {
+   "feature": 15612,
+   "score_animate": 11.40180492401123,
+   "score_inanimate": 7.481786727905273,
+   "pos_score_animate": [
+    0.0,
+    8.015999794006348,
+    26.190000534057617
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.31299999356269836,
+    22.131999969482422
+   ],
+   "density": 0.055773988366127014,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/15612"
+  },
+  {
+   "feature": 6899,
+   "score_animate": 5.688923358917236,
+   "score_inanimate": 10.393980026245117,
+   "pos_score_animate": [
+    0.0,
+    16.913999557495117,
+    0.15299999713897705
+   ],
+   "pos_score_inanimate": [
+    4.829999923706055,
+    23.961000442504883,
+    2.3910000324249268
+   ],
+   "density": 0.0018240039935335517,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/6899"
+  },
+  {
+   "feature": 14919,
+   "score_animate": 7.460784912109375,
+   "score_inanimate": 7.656946182250977,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    22.381999969482422
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    22.97100067138672
+   ],
+   "density": 0.005431478377431631,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/14919"
+  },
+  {
+   "feature": 6577,
+   "score_animate": 6.878507614135742,
+   "score_inanimate": 6.735327243804932,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    20.63599967956543
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    20.20599937438965
+   ],
+   "density": 0.03587207943201065,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/6577"
+  },
+  {
+   "feature": 14423,
+   "score_animate": 5.198954105377197,
+   "score_inanimate": 8.288512229919434,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    15.597000122070312
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    24.865999221801758
+   ],
+   "density": 0.005390944890677929,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/14423"
+  },
+  {
+   "feature": 14010,
+   "score_animate": 6.472928524017334,
+   "score_inanimate": 6.7076568603515625,
+   "pos_score_animate": [
+    0.0,
+    0.0820000022649765,
+    19.336999893188477
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    20.12299919128418
+   ],
+   "density": 0.08244498074054718,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/14010"
+  },
+  {
+   "feature": 13520,
+   "score_animate": 4.644096851348877,
+   "score_inanimate": 8.461027145385742,
+   "pos_score_animate": [
+    0.0,
+    1.6759999990463257,
+    12.255999565124512
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    11.22599983215332,
+    14.156999588012695
+   ],
+   "density": 0.06708281487226486,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/13520"
+  },
+  {
+   "feature": 14623,
+   "score_animate": 6.824086666107178,
+   "score_inanimate": 5.752400875091553,
+   "pos_score_animate": [
+    0.0,
+    19.476999282836914,
+    0.9959999918937683
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    16.472000122070312,
+    0.7850000262260437
+   ],
+   "density": 0.007904017344117165,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/21-gemmascope-res-16k/14623"
+  }
+ ],
+ "22": [
+  {
+   "feature": 10577,
+   "score_animate": 10.233672142028809,
+   "score_inanimate": 18.241453170776367,
+   "pos_score_animate": [
+    0.0,
+    29.80500030517578,
+    0.8960000276565552
+   ],
+   "pos_score_inanimate": [
+    9.385000228881836,
+    39.40999984741211,
+    5.928999900817871
+   ],
+   "density": 0.0028373394161462784,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/10577"
+  },
+  {
+   "feature": 205,
+   "score_animate": 16.350645065307617,
+   "score_inanimate": 9.258955955505371,
+   "pos_score_animate": [
+    49.051998138427734,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    27.777000427246094,
+    0.0,
+    0.0
+   ],
+   "density": 0.009363220073282719,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/205"
+  },
+  {
+   "feature": 4120,
+   "score_animate": 9.937678337097168,
+   "score_inanimate": 9.116621971130371,
+   "pos_score_animate": [
+    0.0,
+    0.7170000076293945,
+    29.09600067138672
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.04399999976158142,
+    27.305999755859375
+   ],
+   "density": 0.02436058595776558,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/4120"
+  },
+  {
+   "feature": 4660,
+   "score_animate": 13.707127571105957,
+   "score_inanimate": 3.235950231552124,
+   "pos_score_animate": [
+    0.0,
+    31.590999603271484,
+    9.529999732971191
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.24300000071525574,
+    9.46500015258789
+   ],
+   "density": 0.01564590074121952,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/4660"
+  },
+  {
+   "feature": 3624,
+   "score_animate": 7.16932487487793,
+   "score_inanimate": 8.731820106506348,
+   "pos_score_animate": [
+    21.507999420166016,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    26.19499969482422,
+    0.0,
+    0.0
+   ],
+   "density": 0.004701877012848854,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/3624"
+  },
+  {
+   "feature": 11104,
+   "score_animate": 7.590463161468506,
+   "score_inanimate": 7.953040599822998,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    22.770999908447266
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    23.858999252319336
+   ],
+   "density": 0.006080013234168291,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/11104"
+  },
+  {
+   "feature": 5134,
+   "score_animate": 6.387228012084961,
+   "score_inanimate": 7.698537826538086,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    19.16200065612793
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    23.09600067138672
+   ],
+   "density": 0.00462081003934145,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/5134"
+  },
+  {
+   "feature": 4289,
+   "score_animate": 4.596578598022461,
+   "score_inanimate": 9.178208351135254,
+   "pos_score_animate": [
+    13.789999961853027,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    27.496999740600586,
+    0.03700000047683716,
+    0.0
+   ],
+   "density": 0.008349885232746601,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/4289"
+  },
+  {
+   "feature": 4101,
+   "score_animate": 4.786569118499756,
+   "score_inanimate": 8.631802558898926,
+   "pos_score_animate": [
+    0.0,
+    3.2869999408721924,
+    11.071999549865723
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    11.609000205993652,
+    14.28600025177002
+   ],
+   "density": 0.06185400113463402,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/4101"
+  },
+  {
+   "feature": 3807,
+   "score_animate": 7.401888370513916,
+   "score_inanimate": 5.904103755950928,
+   "pos_score_animate": [
+    0.0,
+    0.9449999928474426,
+    21.26099967956543
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    1.3489999771118164,
+    16.36400032043457
+   ],
+   "density": 0.02091524563729763,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/22-gemmascope-res-16k/3807"
+  }
+ ],
+ "23": [
+  {
+   "feature": 7575,
+   "score_animate": 8.532153129577637,
+   "score_inanimate": 20.521146774291992,
+   "pos_score_animate": [
+    0.0,
+    25.322999954223633,
+    0.27300000190734863
+   ],
+   "pos_score_inanimate": [
+    13.609999656677246,
+    42.10200119018555,
+    5.8520002365112305
+   ],
+   "density": 0.0029589396435767412,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/7575"
+  },
+  {
+   "feature": 7600,
+   "score_animate": 12.225921630859375,
+   "score_inanimate": 10.138930320739746,
+   "pos_score_animate": [
+    0.0,
+    3.6760001182556152,
+    33.000999450683594
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.05000000074505806,
+    30.367000579833984
+   ],
+   "density": 0.026508858427405357,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/7600"
+  },
+  {
+   "feature": 13828,
+   "score_animate": 8.930676460266113,
+   "score_inanimate": 10.590546607971191,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    26.79199981689453
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    31.77199935913086
+   ],
+   "density": 0.005553078837692738,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/13828"
+  },
+  {
+   "feature": 15333,
+   "score_animate": 6.662862300872803,
+   "score_inanimate": 11.287452697753906,
+   "pos_score_animate": [
+    19.98900032043457,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    33.597999572753906,
+    0.26499998569488525,
+    0.0
+   ],
+   "density": 0.0075392164289951324,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/15333"
+  },
+  {
+   "feature": 1254,
+   "score_animate": 10.58969783782959,
+   "score_inanimate": 7.065545558929443,
+   "pos_score_animate": [
+    13.118000030517578,
+    11.88700008392334,
+    6.763999938964844
+   ],
+   "pos_score_inanimate": [
+    11.170999526977539,
+    3.308000087738037,
+    6.7179999351501465
+   ],
+   "density": 0.005553078837692738,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/1254"
+  },
+  {
+   "feature": 2684,
+   "score_animate": 8.310741424560547,
+   "score_inanimate": 8.224621772766113,
+   "pos_score_animate": [
+    7.875,
+    5.501999855041504,
+    11.555000305175781
+   ],
+   "pos_score_inanimate": [
+    7.303999900817871,
+    5.080999851226807,
+    12.288999557495117
+   ],
+   "density": 0.01511896587908268,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/2684"
+  },
+  {
+   "feature": 8813,
+   "score_animate": 8.191191673278809,
+   "score_inanimate": 8.022337913513184,
+   "pos_score_animate": [
+    0.0,
+    2.7290000915527344,
+    21.844999313354492
+   ],
+   "pos_score_inanimate": [
+    1.347000002861023,
+    2.7709999084472656,
+    19.948999404907227
+   ],
+   "density": 0.03570994362235069,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/8813"
+  },
+  {
+   "feature": 128,
+   "score_animate": 8.503209114074707,
+   "score_inanimate": 4.374881267547607,
+   "pos_score_animate": [
+    25.510000228881836,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    13.085000038146973,
+    0.03999999910593033,
+    0.0
+   ],
+   "density": 0.007863483391702175,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/128"
+  },
+  {
+   "feature": 12384,
+   "score_animate": 7.681615829467773,
+   "score_inanimate": 4.938945293426514,
+   "pos_score_animate": [
+    6.857999801635742,
+    1.1490000486373901,
+    15.036999702453613
+   ],
+   "pos_score_inanimate": [
+    6.4730000495910645,
+    1.7610000371932983,
+    6.581999778747559
+   ],
+   "density": 0.016010701656341553,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/12384"
+  },
+  {
+   "feature": 8574,
+   "score_animate": 7.409637928009033,
+   "score_inanimate": 5.110188007354736,
+   "pos_score_animate": [
+    22.229000091552734,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    15.331000328063965,
+    0.0,
+    0.0
+   ],
+   "density": 0.00652588065713644,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/23-gemmascope-res-16k/8574"
+  }
+ ],
+ "24": [
+  {
+   "feature": 12267,
+   "score_animate": 6.829329013824463,
+   "score_inanimate": 22.111539840698242,
+   "pos_score_animate": [
+    0.0,
+    20.27199935913086,
+    0.2160000056028366
+   ],
+   "pos_score_inanimate": [
+    15.472999572753906,
+    41.055999755859375,
+    9.805999755859375
+   ],
+   "density": 0.0029994731303304434,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/12267"
+  },
+  {
+   "feature": 4858,
+   "score_animate": 13.356021881103516,
+   "score_inanimate": 10.2272310256958,
+   "pos_score_animate": [
+    40.06800079345703,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    30.68199920654297,
+    0.0,
+    0.0
+   ],
+   "density": 0.008187751285731792,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/4858"
+  },
+  {
+   "feature": 12608,
+   "score_animate": 11.616402626037598,
+   "score_inanimate": 10.607048034667969,
+   "pos_score_animate": [
+    0.0,
+    1.9709999561309814,
+    32.87799835205078
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.10400000214576721,
+    31.716999053955078
+   ],
+   "density": 0.013578696176409721,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/12608"
+  },
+  {
+   "feature": 6935,
+   "score_animate": 18.6809024810791,
+   "score_inanimate": 3.0338356494903564,
+   "pos_score_animate": [
+    19.23900032043457,
+    26.58300018310547,
+    10.220000267028809
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    7.051000118255615,
+    2.049999952316284
+   ],
+   "density": 0.006769081577658653,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/6935"
+  },
+  {
+   "feature": 2382,
+   "score_animate": 7.662357807159424,
+   "score_inanimate": 13.511295318603516,
+   "pos_score_animate": [
+    22.98699951171875,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    40.11600112915039,
+    0.4180000126361847,
+    0.0
+   ],
+   "density": 0.007782416883856058,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/2382"
+  },
+  {
+   "feature": 15786,
+   "score_animate": 10.117188453674316,
+   "score_inanimate": 10.369105339050293,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    30.351999282836914
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    31.10700035095215
+   ],
+   "density": 0.005431478377431631,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/15786"
+  },
+  {
+   "feature": 12458,
+   "score_animate": 6.162846088409424,
+   "score_inanimate": 13.390286445617676,
+   "pos_score_animate": [
+    8.932999610900879,
+    9.24899959564209,
+    0.3070000112056732
+   ],
+   "pos_score_inanimate": [
+    24.176000595092773,
+    13.501999855041504,
+    2.493000030517578
+   ],
+   "density": 0.004053342156112194,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/12458"
+  },
+  {
+   "feature": 12388,
+   "score_animate": 14.861396789550781,
+   "score_inanimate": 3.8753185272216797,
+   "pos_score_animate": [
+    31.733999252319336,
+    12.015999794006348,
+    0.8339999914169312
+   ],
+   "pos_score_inanimate": [
+    5.500999927520752,
+    4.61299991607666,
+    1.5119999647140503
+   ],
+   "density": 0.026589924469590187,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/12388"
+  },
+  {
+   "feature": 8719,
+   "score_animate": 7.675474166870117,
+   "score_inanimate": 6.274917125701904,
+   "pos_score_animate": [
+    0.0,
+    16.454999923706055,
+    6.571000099182129
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    18.81100082397461,
+    0.014000000432133675
+   ],
+   "density": 0.02877872996032238,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/8719"
+  },
+  {
+   "feature": 4120,
+   "score_animate": 6.460121154785156,
+   "score_inanimate": 6.287908554077148,
+   "pos_score_animate": [
+    1.9769999980926514,
+    1.4589999914169312,
+    15.944000244140625
+   ],
+   "pos_score_inanimate": [
+    7.704999923706055,
+    1.9739999771118164,
+    9.184000015258789
+   ],
+   "density": 0.018442707136273384,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/24-gemmascope-res-16k/4120"
+  }
+ ],
+ "25": [
+  {
+   "feature": 1115,
+   "score_animate": 23.70258140563965,
+   "score_inanimate": 16.73832893371582,
+   "pos_score_animate": [
+    23.759000778198242,
+    33.9630012512207,
+    13.385000228881836
+   ],
+   "pos_score_inanimate": [
+    17.865999221801758,
+    23.37700080871582,
+    8.972000122070312
+   ],
+   "density": 0.008390418253839016,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/1115"
+  },
+  {
+   "feature": 4361,
+   "score_animate": 10.080195426940918,
+   "score_inanimate": 10.528258323669434,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    30.240999221801758
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    31.584999084472656
+   ],
+   "density": 0.006120546720921993,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/4361"
+  },
+  {
+   "feature": 11975,
+   "score_animate": 7.314666271209717,
+   "score_inanimate": 10.554969787597656,
+   "pos_score_animate": [
+    21.944000244140625,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    31.56800079345703,
+    0.09700000286102295,
+    0.0
+   ],
+   "density": 0.009971221908926964,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/11975"
+  },
+  {
+   "feature": 6181,
+   "score_animate": 8.725713729858398,
+   "score_inanimate": 8.002300262451172,
+   "pos_score_animate": [
+    26.177000045776367,
+    0.0,
+    0.0
+   ],
+   "pos_score_inanimate": [
+    24.006999969482422,
+    0.0,
+    0.0
+   ],
+   "density": 0.0065664141438901424,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/6181"
+  },
+  {
+   "feature": 13446,
+   "score_animate": 8.362754821777344,
+   "score_inanimate": 7.537662029266357,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    25.08799934387207
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    22.613000869750977
+   ],
+   "density": 0.015524300746619701,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/13446"
+  },
+  {
+   "feature": 8283,
+   "score_animate": 7.135261058807373,
+   "score_inanimate": 7.446896076202393,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    21.4060001373291
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    22.340999603271484
+   ],
+   "density": 0.013416562229394913,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/8283"
+  },
+  {
+   "feature": 6433,
+   "score_animate": 7.478168487548828,
+   "score_inanimate": 6.1899285316467285,
+   "pos_score_animate": [
+    0.0,
+    3.380000114440918,
+    19.05500030517578
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.2370000034570694,
+    18.332000732421875
+   ],
+   "density": 0.06116493418812752,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/6433"
+  },
+  {
+   "feature": 12942,
+   "score_animate": 6.811130046844482,
+   "score_inanimate": 4.870391368865967,
+   "pos_score_animate": [
+    20.27400016784668,
+    0.1469999998807907,
+    0.013000000268220901
+   ],
+   "pos_score_inanimate": [
+    14.45199966430664,
+    0.1469999998807907,
+    0.012000000104308128
+   ],
+   "density": 0.010619756765663624,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/12942"
+  },
+  {
+   "feature": 15806,
+   "score_animate": 5.244678974151611,
+   "score_inanimate": 6.347157001495361,
+   "pos_score_animate": [
+    0.0,
+    1.4420000314712524,
+    14.291999816894531
+   ],
+   "pos_score_inanimate": [
+    3.299999952316284,
+    0.11500000208616257,
+    15.62600040435791
+   ],
+   "density": 0.03323740512132645,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/15806"
+  },
+  {
+   "feature": 7506,
+   "score_animate": 6.310312747955322,
+   "score_inanimate": 5.271969318389893,
+   "pos_score_animate": [
+    0.0,
+    0.0,
+    18.930999755859375
+   ],
+   "pos_score_inanimate": [
+    0.0,
+    0.0,
+    15.815999984741211
+   ],
+   "density": 0.03575047850608826,
+   "neuronpedia": "https://www.neuronpedia.org/gemma-2-2b/25-gemmascope-res-16k/7506"
+  }
+ ]
+}

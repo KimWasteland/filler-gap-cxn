@@ -1,0 +1,50 @@
+\section*{3c. Relative clause (raising; Kayne 1994, Bianchi 1999): \textit{the book which John read}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[DP
+  [D\\\w{the}]
+  [CP
+    [DP, name=rel
+      [NP\\\w{book}, name=hd]
+      [D$'$
+        [D\\\w{which}\\\feat{\textit{i}Rel}]
+        [NP\\\cpy{book}, name=hd0]
+      ]
+    ]
+    [C$'$
+      [C\\\feat{Rel, \uF{Rel}, EF}\\\nul]
+      [TP
+        [DP\\\w{John}, name=subj]
+        [T$'$
+          [T\\\feat{past, \uF{\phif}, EPP}\\\nul]
+          [$v$P
+            [DP\\\cpy{which book}, name=rel1]
+            [$v'$
+              [DP\\\cpy{John}, name=subj0]
+              [$v'$
+                [$v$
+                  [V\\\w{read}, name=Vv]
+                  [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+                ]
+                [VP
+                  [V\\\cpy{read}, name=V0]
+                  [DP\\\cpy{which book}, name=rel0]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (rel0)  to[out=south west, in=south] (rel1);
+\abar{rel1}{rel}{hd}
+\draw[mv] (hd0.south) .. controls +(0,-1.3) and +(0,-1.7) .. (hd.south);   % NP -> Spec of relative DP
+\draw[mv] (subj0) to[out=west,       in=south] (subj);
+\draw[mv] (V0)    to[out=south west, in=south] (Vv);
+\end{forest}
+\end{adjustbox}
+
+\medskip
+\footnotesize The external D \w{the} selects CP directly; the head noun originates inside the relative clause.

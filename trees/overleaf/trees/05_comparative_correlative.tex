@@ -1,0 +1,81 @@
+\section*{5. Comparative correlative (after den Dikken 2005): \textit{The more you read, the more you understand.}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[CP
+  [CP\\(subordinate), name=sub
+    [DegP, name=d1
+      [Deg\\\w{the}, name=d1L]
+      [QP\\\w{more}]
+    ]
+    [C$'$
+      [C\\\feat{Deg, \uF{Deg}, EF}\\\nul]
+      [TP
+        [DP\\\w{you}, name=s1]
+        [T$'$
+          [T\\\feat{pres, \uF{\phif}, EPP}\\\nul]
+          [$v$P
+            [DegP\\\cpy{the more}, name=d1e]
+            [$v'$
+              [DP\\\cpy{you}, name=s1v]
+              [$v'$
+                [$v$
+                  [V\\\w{read}, name=V1v]
+                  [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+                ]
+                [VP
+                  [V\\\cpy{read}, name=V1]
+                  [DegP\\\cpy{the more}, name=d1o]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+  [CP\\(matrix)
+    [DegP, name=d2
+      [Deg\\\w{the}, name=d2L]
+      [QP\\\w{more}]
+    ]
+    [C$'$
+      [C\\\feat{Deg, \uF{Deg}, EF}\\\nul]
+      [TP
+        [DP\\\w{you}, name=s2]
+        [T$'$
+          [T\\\feat{pres, \uF{\phif}, EPP}\\\nul]
+          [$v$P
+            [DegP\\\cpy{the more}, name=d2e]
+            [$v'$
+              [DP\\\cpy{you}, name=s2v]
+              [$v'$
+                [$v$
+                  [V\\\w{understand}, name=V2v]
+                  [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+                ]
+                [VP
+                  [V\\\cpy{understand}, name=V2]
+                  [DegP\\\cpy{the more}, name=d2o]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (d1o) to[out=south west, in=south] (d1e);
+\abar{d1e}{d1}{d1L}
+\draw[mv] (s1v) to[out=west,       in=south] (s1);
+\draw[mv] (V1)  to[out=south west, in=south] (V1v);
+\draw[mv] (d2o) to[out=south west, in=south] (d2e);
+\abar{d2e}{d2}{d2L}
+\draw[mv] (s2v) to[out=west,       in=south] (s2);
+\draw[mv] (V2)  to[out=south west, in=south] (V2v);
+\end{forest}
+\end{adjustbox}
+
+\medskip
+\footnotesize The subordinate CP is adjoined to the matrix CP (two-segment CP). Both clauses involve
+A-bar movement of DegP through the $v$P edge, hence island sensitivity in each clause.

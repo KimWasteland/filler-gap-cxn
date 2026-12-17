@@ -1,0 +1,1878 @@
+{
+ "summary": {
+  "animate|base|amplify|dep_tracers|x1.0": {
+   "top1_changed": 0.0,
+   "before": {
+    "gap": 0.06,
+    "object": 0.2,
+    "other": 0.74
+   },
+   "after": {
+    "gap": 0.06,
+    "object": 0.2,
+    "other": 0.74
+   }
+  },
+  "animate|base|amplify|dep_tracers|x4.0": {
+   "top1_changed": 0.155,
+   "before": {
+    "gap": 0.06,
+    "object": 0.2,
+    "other": 0.74
+   },
+   "after": {
+    "gap": 0.085,
+    "object": 0.165,
+    "other": 0.75
+   }
+  },
+  "animate|base|amplify|output|x1.0": {
+   "top1_changed": 0.355,
+   "before": {
+    "gap": 0.06,
+    "object": 0.2,
+    "other": 0.74
+   },
+   "after": {
+    "gap": 0.225,
+    "object": 0.205,
+    "other": 0.57
+   }
+  },
+  "animate|base|amplify|output|x4.0": {
+   "top1_changed": 0.94,
+   "before": {
+    "gap": 0.06,
+    "object": 0.2,
+    "other": 0.74
+   },
+   "after": {
+    "gap": 0.69,
+    "object": 0.0,
+    "other": 0.31
+   }
+  },
+  "animate|fg|ablate|dep_tracers": {
+   "top1_changed": 0.125,
+   "before": {
+    "gap": 0.435,
+    "object": 0.075,
+    "other": 0.49
+   },
+   "after": {
+    "gap": 0.5,
+    "object": 0.07,
+    "other": 0.43
+   }
+  },
+  "animate|fg|ablate|output": {
+   "top1_changed": 0.66,
+   "before": {
+    "gap": 0.435,
+    "object": 0.075,
+    "other": 0.49
+   },
+   "after": {
+    "gap": 0.09,
+    "object": 0.225,
+    "other": 0.685
+   }
+  },
+  "inanimate|base|amplify|dep_tracers|x1.0": {
+   "top1_changed": 0.055,
+   "before": {
+    "gap": 0.015,
+    "object": 0.57,
+    "other": 0.415
+   },
+   "after": {
+    "gap": 0.02,
+    "object": 0.61,
+    "other": 0.37
+   }
+  },
+  "inanimate|base|amplify|dep_tracers|x4.0": {
+   "top1_changed": 0.335,
+   "before": {
+    "gap": 0.015,
+    "object": 0.57,
+    "other": 0.415
+   },
+   "after": {
+    "gap": 0.025,
+    "object": 0.745,
+    "other": 0.23
+   }
+  },
+  "inanimate|base|amplify|output|x1.0": {
+   "top1_changed": 0.31,
+   "before": {
+    "gap": 0.015,
+    "object": 0.57,
+    "other": 0.415
+   },
+   "after": {
+    "gap": 0.145,
+    "object": 0.42,
+    "other": 0.435
+   }
+  },
+  "inanimate|base|amplify|output|x4.0": {
+   "top1_changed": 0.98,
+   "before": {
+    "gap": 0.015,
+    "object": 0.57,
+    "other": 0.415
+   },
+   "after": {
+    "gap": 0.79,
+    "object": 0.0,
+    "other": 0.21
+   }
+  },
+  "inanimate|fg|ablate|dep_tracers": {
+   "top1_changed": 0.14,
+   "before": {
+    "gap": 0.27,
+    "object": 0.21,
+    "other": 0.52
+   },
+   "after": {
+    "gap": 0.24,
+    "object": 0.275,
+    "other": 0.485
+   }
+  },
+  "inanimate|fg|ablate|output": {
+   "top1_changed": 0.73,
+   "before": {
+    "gap": 0.27,
+    "object": 0.21,
+    "other": 0.52
+   },
+   "after": {
+    "gap": 0.025,
+    "object": 0.785,
+    "other": 0.19
+   }
+  }
+ },
+ "examples": {
+  "animate|base|amplify|dep_tracers|x1.0": [
+   {
+    "sentence": "I remember that the librarian loved",
+    "before": [
+     [
+      " to",
+      0.315
+     ],
+     [
+      " the",
+      0.131
+     ],
+     [
+      " me",
+      0.116
+     ],
+     [
+      " this",
+      0.048
+     ],
+     [
+      " her",
+      0.043
+     ]
+    ],
+    "after": [
+     [
+      " to",
+      0.344
+     ],
+     [
+      " the",
+      0.126
+     ],
+     [
+      " me",
+      0.098
+     ],
+     [
+      " this",
+      0.047
+     ],
+     [
+      " it",
+      0.041
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete followed",
+    "before": [
+     [
+      " the",
+      0.238
+     ],
+     [
+      " him",
+      0.164
+     ],
+     [
+      " his",
+      0.099
+     ],
+     [
+      " a",
+      0.099
+     ],
+     [
+      " her",
+      0.088
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.266
+     ],
+     [
+      " him",
+      0.142
+     ],
+     [
+      " his",
+      0.098
+     ],
+     [
+      " a",
+      0.098
+     ],
+     [
+      " her",
+      0.086
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer liked",
+    "before": [
+     [
+      " her",
+      0.629
+     ],
+     [
+      " the",
+      0.075
+     ],
+     [
+      " him",
+      0.052
+     ],
+     [
+      " to",
+      0.04
+     ],
+     [
+      " it",
+      0.024
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.608
+     ],
+     [
+      " the",
+      0.073
+     ],
+     [
+      " to",
+      0.05
+     ],
+     [
+      " him",
+      0.044
+     ],
+     [
+      " it",
+      0.03
+     ]
+    ]
+   }
+  ],
+  "animate|base|amplify|dep_tracers|x4.0": [
+   {
+    "sentence": "I remember that the librarian loved",
+    "before": [
+     [
+      " to",
+      0.315
+     ],
+     [
+      " the",
+      0.131
+     ],
+     [
+      " me",
+      0.116
+     ],
+     [
+      " this",
+      0.048
+     ],
+     [
+      " her",
+      0.043
+     ]
+    ],
+    "after": [
+     [
+      " to",
+      0.439
+     ],
+     [
+      " the",
+      0.086
+     ],
+     [
+      " exactly",
+      0.052
+     ],
+     [
+      " me",
+      0.046
+     ],
+     [
+      " this",
+      0.041
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete followed",
+    "before": [
+     [
+      " the",
+      0.238
+     ],
+     [
+      " him",
+      0.164
+     ],
+     [
+      " his",
+      0.099
+     ],
+     [
+      " a",
+      0.099
+     ],
+     [
+      " her",
+      0.088
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.258
+     ],
+     [
+      " exactly",
+      0.138
+     ],
+     [
+      " him",
+      0.084
+     ],
+     [
+      " his",
+      0.065
+     ],
+     [
+      " a",
+      0.058
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer liked",
+    "before": [
+     [
+      " her",
+      0.629
+     ],
+     [
+      " the",
+      0.075
+     ],
+     [
+      " him",
+      0.052
+     ],
+     [
+      " to",
+      0.04
+     ],
+     [
+      " it",
+      0.024
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.341
+     ],
+     [
+      " exactly",
+      0.098
+     ],
+     [
+      " to",
+      0.098
+     ],
+     [
+      " the",
+      0.067
+     ],
+     [
+      " and",
+      0.036
+     ]
+    ]
+   }
+  ],
+  "animate|base|amplify|output|x1.0": [
+   {
+    "sentence": "I remember that the librarian loved",
+    "before": [
+     [
+      " to",
+      0.315
+     ],
+     [
+      " the",
+      0.131
+     ],
+     [
+      " me",
+      0.116
+     ],
+     [
+      " this",
+      0.048
+     ],
+     [
+      " her",
+      0.043
+     ]
+    ],
+    "after": [
+     [
+      " to",
+      0.272
+     ],
+     [
+      ".",
+      0.078
+     ],
+     [
+      " me",
+      0.069
+     ],
+     [
+      ",",
+      0.061
+     ],
+     [
+      " the",
+      0.061
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete followed",
+    "before": [
+     [
+      " the",
+      0.238
+     ],
+     [
+      " him",
+      0.164
+     ],
+     [
+      " his",
+      0.099
+     ],
+     [
+      " a",
+      0.099
+     ],
+     [
+      " her",
+      0.088
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.088
+     ],
+     [
+      " in",
+      0.077
+     ],
+     [
+      " him",
+      0.068
+     ],
+     [
+      " her",
+      0.047
+     ],
+     [
+      " was",
+      0.047
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer liked",
+    "before": [
+     [
+      " her",
+      0.629
+     ],
+     [
+      " the",
+      0.075
+     ],
+     [
+      " him",
+      0.052
+     ],
+     [
+      " to",
+      0.04
+     ],
+     [
+      " it",
+      0.024
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.348
+     ],
+     [
+      ".",
+      0.069
+     ],
+     [
+      ",",
+      0.061
+     ],
+     [
+      " to",
+      0.061
+     ],
+     [
+      " the",
+      0.037
+     ]
+    ]
+   }
+  ],
+  "animate|base|amplify|output|x4.0": [
+   {
+    "sentence": "I remember that the librarian loved",
+    "before": [
+     [
+      " to",
+      0.315
+     ],
+     [
+      " the",
+      0.131
+     ],
+     [
+      " me",
+      0.116
+     ],
+     [
+      " this",
+      0.048
+     ],
+     [
+      " her",
+      0.043
+     ]
+    ],
+    "after": [
+     [
+      " was",
+      0.104
+     ],
+     [
+      ",",
+      0.081
+     ],
+     [
+      " in",
+      0.081
+     ],
+     [
+      " when",
+      0.071
+     ],
+     [
+      ".",
+      0.063
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete followed",
+    "before": [
+     [
+      " the",
+      0.238
+     ],
+     [
+      " him",
+      0.164
+     ],
+     [
+      " his",
+      0.099
+     ],
+     [
+      " a",
+      0.099
+     ],
+     [
+      " her",
+      0.088
+     ]
+    ],
+    "after": [
+     [
+      " in",
+      0.123
+     ],
+     [
+      " was",
+      0.096
+     ],
+     [
+      ",",
+      0.066
+     ],
+     [
+      ".",
+      0.045
+     ],
+     [
+      " on",
+      0.045
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer liked",
+    "before": [
+     [
+      " her",
+      0.629
+     ],
+     [
+      " the",
+      0.075
+     ],
+     [
+      " him",
+      0.052
+     ],
+     [
+      " to",
+      0.04
+     ],
+     [
+      " it",
+      0.024
+     ]
+    ],
+    "after": [
+     [
+      " in",
+      0.101
+     ],
+     [
+      ",",
+      0.089
+     ],
+     [
+      ".",
+      0.089
+     ],
+     [
+      " was",
+      0.061
+     ],
+     [
+      " to",
+      0.047
+     ]
+    ]
+   }
+  ],
+  "animate|fg|ablate|dep_tracers|xNone": [
+   {
+    "sentence": "I remember who the librarian loved",
+    "before": [
+     [
+      ".",
+      0.187
+     ],
+     [
+      ",",
+      0.1
+     ],
+     [
+      " to",
+      0.089
+     ],
+     [
+      " the",
+      0.078
+     ],
+     [
+      " best",
+      0.069
+     ]
+    ],
+    "after": [
+     [
+      ".",
+      0.21
+     ],
+     [
+      ",",
+      0.099
+     ],
+     [
+      " to",
+      0.077
+     ],
+     [
+      " the",
+      0.077
+     ],
+     [
+      " best",
+      0.053
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me who the athlete followed",
+    "before": [
+     [
+      ".",
+      0.165
+     ],
+     [
+      ",",
+      0.1
+     ],
+     [
+      " me",
+      0.078
+     ],
+     [
+      " and",
+      0.069
+     ],
+     [
+      " on",
+      0.061
+     ]
+    ],
+    "after": [
+     [
+      ".",
+      0.18
+     ],
+     [
+      ",",
+      0.085
+     ],
+     [
+      " me",
+      0.075
+     ],
+     [
+      " was",
+      0.058
+     ],
+     [
+      " on",
+      0.058
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe who the volunteer liked",
+    "before": [
+     [
+      ".",
+      0.222
+     ],
+     [
+      " her",
+      0.153
+     ],
+     [
+      " to",
+      0.105
+     ],
+     [
+      ",",
+      0.064
+     ],
+     [
+      " the",
+      0.05
+     ]
+    ],
+    "after": [
+     [
+      ".",
+      0.219
+     ],
+     [
+      " her",
+      0.151
+     ],
+     [
+      " to",
+      0.104
+     ],
+     [
+      ",",
+      0.071
+     ],
+     [
+      "\n\n",
+      0.043
+     ]
+    ]
+   }
+  ],
+  "animate|fg|ablate|output|xNone": [
+   {
+    "sentence": "I remember who the librarian loved",
+    "before": [
+     [
+      ".",
+      0.187
+     ],
+     [
+      ",",
+      0.1
+     ],
+     [
+      " to",
+      0.089
+     ],
+     [
+      " the",
+      0.078
+     ],
+     [
+      " best",
+      0.069
+     ]
+    ],
+    "after": [
+     [
+      " me",
+      0.322
+     ],
+     [
+      " to",
+      0.118
+     ],
+     [
+      " the",
+      0.104
+     ],
+     [
+      " you",
+      0.049
+     ],
+     [
+      " her",
+      0.044
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me who the athlete followed",
+    "before": [
+     [
+      ".",
+      0.165
+     ],
+     [
+      ",",
+      0.1
+     ],
+     [
+      " me",
+      0.078
+     ],
+     [
+      " and",
+      0.069
+     ],
+     [
+      " on",
+      0.061
+     ]
+    ],
+    "after": [
+     [
+      " by",
+      0.175
+     ],
+     [
+      " him",
+      0.155
+     ],
+     [
+      " me",
+      0.137
+     ],
+     [
+      " the",
+      0.106
+     ],
+     [
+      " her",
+      0.094
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe who the volunteer liked",
+    "before": [
+     [
+      ".",
+      0.222
+     ],
+     [
+      " her",
+      0.153
+     ],
+     [
+      " to",
+      0.105
+     ],
+     [
+      ",",
+      0.064
+     ],
+     [
+      " the",
+      0.05
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.488
+     ],
+     [
+      " to",
+      0.085
+     ],
+     [
+      " the",
+      0.075
+     ],
+     [
+      ".",
+      0.035
+     ],
+     [
+      " him",
+      0.028
+     ]
+    ]
+   }
+  ],
+  "inanimate|base|amplify|dep_tracers|x1.0": [
+   {
+    "sentence": "I remember that the librarian arranged",
+    "before": [
+     [
+      " a",
+      0.229
+     ],
+     [
+      " for",
+      0.202
+     ],
+     [
+      " the",
+      0.202
+     ],
+     [
+      " to",
+      0.051
+     ],
+     [
+      " it",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.222
+     ],
+     [
+      " a",
+      0.222
+     ],
+     [
+      " for",
+      0.196
+     ],
+     [
+      " to",
+      0.056
+     ],
+     [
+      " it",
+      0.03
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete designed",
+    "before": [
+     [
+      " the",
+      0.29
+     ],
+     [
+      " a",
+      0.199
+     ],
+     [
+      " his",
+      0.107
+     ],
+     [
+      " and",
+      0.065
+     ],
+     [
+      " this",
+      0.057
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.293
+     ],
+     [
+      " a",
+      0.178
+     ],
+     [
+      " his",
+      0.108
+     ],
+     [
+      " and",
+      0.074
+     ],
+     [
+      " this",
+      0.058
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer rearranged",
+    "before": [
+     [
+      " the",
+      0.338
+     ],
+     [
+      " her",
+      0.338
+     ],
+     [
+      " his",
+      0.059
+     ],
+     [
+      " all",
+      0.046
+     ],
+     [
+      " their",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.344
+     ],
+     [
+      " her",
+      0.344
+     ],
+     [
+      " his",
+      0.06
+     ],
+     [
+      " all",
+      0.041
+     ],
+     [
+      " their",
+      0.036
+     ]
+    ]
+   }
+  ],
+  "inanimate|base|amplify|dep_tracers|x4.0": [
+   {
+    "sentence": "I remember that the librarian arranged",
+    "before": [
+     [
+      " a",
+      0.229
+     ],
+     [
+      " for",
+      0.202
+     ],
+     [
+      " the",
+      0.202
+     ],
+     [
+      " to",
+      0.051
+     ],
+     [
+      " it",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.283
+     ],
+     [
+      " for",
+      0.195
+     ],
+     [
+      " a",
+      0.092
+     ],
+     [
+      " to",
+      0.081
+     ],
+     [
+      " exactly",
+      0.043
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete designed",
+    "before": [
+     [
+      " the",
+      0.29
+     ],
+     [
+      " a",
+      0.199
+     ],
+     [
+      " his",
+      0.107
+     ],
+     [
+      " and",
+      0.065
+     ],
+     [
+      " this",
+      0.057
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.249
+     ],
+     [
+      " exactly",
+      0.104
+     ],
+     [
+      " his",
+      0.081
+     ],
+     [
+      " and",
+      0.081
+     ],
+     [
+      " to",
+      0.071
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer rearranged",
+    "before": [
+     [
+      " the",
+      0.338
+     ],
+     [
+      " her",
+      0.338
+     ],
+     [
+      " his",
+      0.059
+     ],
+     [
+      " all",
+      0.046
+     ],
+     [
+      " their",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.355
+     ],
+     [
+      " her",
+      0.277
+     ],
+     [
+      " exactly",
+      0.07
+     ],
+     [
+      " his",
+      0.062
+     ],
+     [
+      " their",
+      0.037
+     ]
+    ]
+   }
+  ],
+  "inanimate|base|amplify|output|x1.0": [
+   {
+    "sentence": "I remember that the librarian arranged",
+    "before": [
+     [
+      " a",
+      0.229
+     ],
+     [
+      " for",
+      0.202
+     ],
+     [
+      " the",
+      0.202
+     ],
+     [
+      " to",
+      0.051
+     ],
+     [
+      " it",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " for",
+      0.278
+     ],
+     [
+      " a",
+      0.149
+     ],
+     [
+      " the",
+      0.102
+     ],
+     [
+      " to",
+      0.08
+     ],
+     [
+      " in",
+      0.038
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete designed",
+    "before": [
+     [
+      " the",
+      0.29
+     ],
+     [
+      " a",
+      0.199
+     ],
+     [
+      " his",
+      0.107
+     ],
+     [
+      " and",
+      0.065
+     ],
+     [
+      " this",
+      0.057
+     ]
+    ],
+    "after": [
+     [
+      " and",
+      0.112
+     ],
+     [
+      " was",
+      0.077
+     ],
+     [
+      " the",
+      0.077
+     ],
+     [
+      " for",
+      0.077
+     ],
+     [
+      " a",
+      0.068
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer rearranged",
+    "before": [
+     [
+      " the",
+      0.338
+     ],
+     [
+      " her",
+      0.338
+     ],
+     [
+      " his",
+      0.059
+     ],
+     [
+      " all",
+      0.046
+     ],
+     [
+      " their",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.187
+     ],
+     [
+      " the",
+      0.165
+     ],
+     [
+      " in",
+      0.054
+     ],
+     [
+      " his",
+      0.047
+     ],
+     [
+      ".",
+      0.042
+     ]
+    ]
+   }
+  ],
+  "inanimate|base|amplify|output|x4.0": [
+   {
+    "sentence": "I remember that the librarian arranged",
+    "before": [
+     [
+      " a",
+      0.229
+     ],
+     [
+      " for",
+      0.202
+     ],
+     [
+      " the",
+      0.202
+     ],
+     [
+      " to",
+      0.051
+     ],
+     [
+      " it",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " for",
+      0.194
+     ],
+     [
+      " in",
+      0.104
+     ],
+     [
+      " was",
+      0.063
+     ],
+     [
+      ",",
+      0.056
+     ],
+     [
+      " when",
+      0.056
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me that the athlete designed",
+    "before": [
+     [
+      " the",
+      0.29
+     ],
+     [
+      " a",
+      0.199
+     ],
+     [
+      " his",
+      0.107
+     ],
+     [
+      " and",
+      0.065
+     ],
+     [
+      " this",
+      0.057
+     ]
+    ],
+    "after": [
+     [
+      " was",
+      0.107
+     ],
+     [
+      " in",
+      0.094
+     ],
+     [
+      ",",
+      0.083
+     ],
+     [
+      " for",
+      0.057
+     ],
+     [
+      " and",
+      0.057
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe that the volunteer rearranged",
+    "before": [
+     [
+      " the",
+      0.338
+     ],
+     [
+      " her",
+      0.338
+     ],
+     [
+      " his",
+      0.059
+     ],
+     [
+      " all",
+      0.046
+     ],
+     [
+      " their",
+      0.031
+     ]
+    ],
+    "after": [
+     [
+      " in",
+      0.12
+     ],
+     [
+      " for",
+      0.093
+     ],
+     [
+      ".",
+      0.073
+     ],
+     [
+      ",",
+      0.073
+     ],
+     [
+      " on",
+      0.05
+     ]
+    ]
+   }
+  ],
+  "inanimate|fg|ablate|dep_tracers|xNone": [
+   {
+    "sentence": "I remember what the librarian arranged",
+    "before": [
+     [
+      " for",
+      0.491
+     ],
+     [
+      " to",
+      0.075
+     ],
+     [
+      " in",
+      0.059
+     ],
+     [
+      ".",
+      0.036
+     ],
+     [
+      " the",
+      0.028
+     ]
+    ],
+    "after": [
+     [
+      " for",
+      0.481
+     ],
+     [
+      " to",
+      0.065
+     ],
+     [
+      " in",
+      0.057
+     ],
+     [
+      " the",
+      0.04
+     ],
+     [
+      ".",
+      0.031
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me what the athlete designed",
+    "before": [
+     [
+      " for",
+      0.173
+     ],
+     [
+      " to",
+      0.093
+     ],
+     [
+      ".",
+      0.072
+     ],
+     [
+      " was",
+      0.072
+     ],
+     [
+      " and",
+      0.072
+     ]
+    ],
+    "after": [
+     [
+      " for",
+      0.154
+     ],
+     [
+      " and",
+      0.073
+     ],
+     [
+      " the",
+      0.073
+     ],
+     [
+      " was",
+      0.073
+     ],
+     [
+      " to",
+      0.073
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe what the volunteer rearranged",
+    "before": [
+     [
+      ".",
+      0.201
+     ],
+     [
+      " in",
+      0.107
+     ],
+     [
+      " her",
+      0.074
+     ],
+     [
+      " for",
+      0.065
+     ],
+     [
+      " the",
+      0.065
+     ]
+    ],
+    "after": [
+     [
+      ".",
+      0.177
+     ],
+     [
+      " in",
+      0.108
+     ],
+     [
+      " her",
+      0.095
+     ],
+     [
+      " the",
+      0.084
+     ],
+     [
+      " for",
+      0.065
+     ]
+    ]
+   }
+  ],
+  "inanimate|fg|ablate|output|xNone": [
+   {
+    "sentence": "I remember what the librarian arranged",
+    "before": [
+     [
+      " for",
+      0.491
+     ],
+     [
+      " to",
+      0.075
+     ],
+     [
+      " in",
+      0.059
+     ],
+     [
+      ".",
+      0.036
+     ],
+     [
+      " the",
+      0.028
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.241
+     ],
+     [
+      " for",
+      0.165
+     ],
+     [
+      " my",
+      0.089
+     ],
+     [
+      " a",
+      0.078
+     ],
+     [
+      " it",
+      0.061
+     ]
+    ]
+   },
+   {
+    "sentence": "The mayor told me what the athlete designed",
+    "before": [
+     [
+      " for",
+      0.173
+     ],
+     [
+      " to",
+      0.093
+     ],
+     [
+      ".",
+      0.072
+     ],
+     [
+      " was",
+      0.072
+     ],
+     [
+      " and",
+      0.072
+     ]
+    ],
+    "after": [
+     [
+      " the",
+      0.18
+     ],
+     [
+      " his",
+      0.096
+     ],
+     [
+      " for",
+      0.066
+     ],
+     [
+      " to",
+      0.066
+     ],
+     [
+      " a",
+      0.066
+     ]
+    ]
+   },
+   {
+    "sentence": "She can not believe what the volunteer rearranged",
+    "before": [
+     [
+      ".",
+      0.201
+     ],
+     [
+      " in",
+      0.107
+     ],
+     [
+      " her",
+      0.074
+     ],
+     [
+      " for",
+      0.065
+     ],
+     [
+      " the",
+      0.065
+     ]
+    ],
+    "after": [
+     [
+      " her",
+      0.288
+     ],
+     [
+      " the",
+      0.254
+     ],
+     [
+      " his",
+      0.057
+     ],
+     [
+      ".",
+      0.044
+     ],
+     [
+      " in",
+      0.034
+     ]
+    ]
+   }
+  ]
+ }
+}

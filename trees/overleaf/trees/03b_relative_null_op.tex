@@ -1,0 +1,46 @@
+\section*{3b. Relative clause (null operator): \textit{the book (that) John read}}
+\begin{adjustbox}{max width=\linewidth, max totalheight=0.82\textheight, center}
+\begin{forest}
+[DP
+  [D\\\w{the}]
+  [NP
+    [NP\\\w{book}]
+    [CP
+      [Op\\\feat{\textit{i}Rel}, name=op]
+      [C$'$
+        [C\\\feat{Rel, \uF{Rel}, EF}\\\w{that} / \nul]
+        [TP
+          [DP\\\w{John}, name=subj]
+          [T$'$
+            [T\\\feat{past, \uF{\phif}, EPP}\\\nul]
+            [$v$P
+              [Op\\\cpy{Op}, name=op1]
+              [$v'$
+                [DP\\\cpy{John}, name=subj0]
+                [$v'$
+                  [$v$
+                    [V\\\w{read}, name=Vv]
+                    [$v$\\\feat{\uF{\phif}, EF}\\\nul]
+                  ]
+                  [VP
+                    [V\\\cpy{read}, name=V0]
+                    [Op\\\cpy{Op}, name=op0]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+\draw[mv] (op0)   to[out=south west, in=south] (op1);
+\draw[mv] (op1)   to[out=west,       in=south] (op);
+\draw[mv] (subj0) to[out=west,       in=south] (subj);
+\draw[mv] (V0)    to[out=south west, in=south] (Vv);
+\end{forest}
+\end{adjustbox}
+
+\medskip
+\footnotesize Op is identified with the head NP \w{book} by predication / coindexation (not movement).
